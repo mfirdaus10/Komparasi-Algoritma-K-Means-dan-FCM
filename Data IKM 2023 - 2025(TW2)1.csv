@@ -1,0 +1,1345 @@
+Nama,Usia,Jenis Kelamin,Pendidikan,Pekerjaan,Persyaratan pelayanan,"Sistem, mekanisme, prosedur",Waktu penyelesaian pelayanan,Biaya/ Tarif,Produk/ hasil layanan,Kompetensi pelaksana,Perilaku pelaksana,Sarana dan Prasarana,Penanganan pengaduan
+Responden 1,23,Perempuan,SLTA,IBU RUMAH TANGGA,3,3,3,4,3,3,3,4,4
+Responden 2,54,Laki-Laki,SLTP,SWASTA,3,3,4,4,3,3,3,4,3
+Responden 3,37,Laki-Laki,SLTA,SWASTA,3,3,3,4,4,4,3,4,3
+Responden 4,37,Laki-Laki,TAMAT SD,NELAYAN,3,4,4,4,4,4,3,4,3
+Responden 5,57,Perempuan,TAMAT SD,WIRAUSAHA,3,3,4,4,4,3,4,4,3
+Responden 6,-,Perempuan,TAMAT SD,WIRAUSAHA,3,3,4,4,4,3,4,4,4
+Responden 7,-,Laki-Laki,SLTA,WIRAUSAHA,4,3,3,4,3,4,4,4,4
+Responden 8,-,Laki-Laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 9,27,Laki-Laki,SLTP,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 10,30,Laki-Laki,TAMAT SD,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 11,57,Laki-Laki,TAMAT SD,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 12,30,Laki-Laki,SLTA,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 13,47,Perempuan,SLTP,WIRAUSAHA,3,3,3,4,4,3,3,4,3
+Responden 14,46,Laki-Laki,TAMAT SD,WIRAUSAHA,3,3,3,4,3,3,4,3,4
+Responden 15,27,Laki-Laki,S1,KARYAWAN HONORER,3,3,3,4,3,3,4,4,4
+Responden 16,46,Perempuan,TAMAT SD,SWASTA,3,3,3,4,3,4,3,4,3
+Responden 17,59,Laki-Laki,TAMAT SD,NELAYAN,3,3,4,4,3,3,4,4,4
+Responden 18,73,Laki-Laki,TAMAT SD,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 19,42,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 20,-,Laki-Laki,TAMAT SD,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 21,52,Laki-Laki,SLTA,NELAYAN,3,3,3,4,4,4,4,4,4
+Responden 22,50,Perempuan,SLTP,NELAYAN,4,4,3,4,3,3,3,4,3
+Responden 23,26,Perempuan,S1,KARYAWAN HONORER,4,4,3,4,4,3,4,3,4
+Responden 24,31,Laki-Laki,SLTA,NELAYAN,4,3,3,4,3,3,3,4,4
+Responden 25,27,Laki-Laki,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 26,46,Laki-Laki,SLTA,NELAYAN,4,4,4,4,4,3,3,4,4
+Responden 27,44,Perempuan,SLTP,IBU RUMAH TANGGA,4,4,3,4,3,3,3,4,3
+Responden 28,44,Laki-Laki,SLTP,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 29,46,Perempuan,SLTA,IBU RUMAH TANGGA,4,4,4,4,4,4,4,4,4
+Responden 30,34,Laki-Laki,SLTA,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 31,27,Laki-Laki,SLTA,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 32,64,Laki-Laki,TAMAT SD,NELAYAN,4,4,4,4,4,4,3,4,4
+Responden 33,54,Perempuan,TAMAT SD,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 34,36,Perempuan,SLTA,PNS,3,3,3,4,3,3,3,4,3
+Responden 35,52,Perempuan,SLTP,SWASTA,3,3,3,4,3,3,3,4,3
+Responden 36,45,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 37,40,Laki-Laki,TAMAT SD,SWASTA,3,4,3,4,3,4,3,4,4
+Responden 38,30,Laki-Laki,D3,PNS,4,4,4,4,4,4,3,4,4
+Responden 39,52,Laki-Laki,SLTA,SWASTA,3,3,3,4,3,3,3,4,3
+Responden 40,58,Laki-Laki,TAMAT SD,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 41,-,Laki-Laki,S1,KARYAWAN HONORER,3,3,3,4,3,3,3,4,3
+Responden 42,37,Perempuan,SLTA,WIRAUSAHA,4,4,3,4,4,3,4,4,3
+Responden 43,31,Laki-Laki,SLTA,WIRAUSAHA,4,3,3,4,3,3,3,3,3
+Responden 44,46,Perempuan,SLTP,WIRAUSAHA,3,3,3,4,3,3,3,4,3
+Responden 45,31,Laki-Laki,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 46,25,Perempuan,S1,KARYAWAN HONORER,4,4,3,4,4,4,4,4,4
+Responden 47,51,Perempuan,SLTP,WIRAUSAHA,3,4,3,4,3,3,3,4,4
+Responden 48,30,Perempuan,D3,PNS,4,4,4,4,4,4,4,4,3
+Responden 49,70,Laki-Laki,TAMAT SD,WIRAUSAHA,3,3,3,4,4,3,3,4,4
+Responden 50,28,Perempuan,SLTA,SWASTA,3,3,3,4,4,3,3,4,3
+Responden 51,28,Laki-Laki,D3,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 52,32,Perempuan,D3,PNS,4,4,3,4,4,4,4,4,3
+Responden 53,46,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,3,3,4
+Responden 54,44,Perempuan,SLTP,WIRAUSAHA,4,4,3,4,4,3,3,4,3
+Responden 55,-,Perempuan,D3,PNS,3,3,3,4,3,4,4,4,3
+Responden 56,-,Perempuan,S1,PNS,3,3,3,4,3,3,3,4,3
+Responden 57,39,Perempuan,S1,PNS,4,4,3,4,4,3,4,4,4
+Responden 58,22,Perempuan,S1,PELAJAR/MAHASISWA,4,4,3,4,3,3,4,4,3
+Responden 59,21,Laki-Laki,S1,PELAJAR/MAHASISWA,4,3,3,4,3,3,3,4,4
+Responden 60,32,Perempuan,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 61,54,Laki-Laki,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 62,49,Perempuan,D3,PNS,3,3,3,4,3,3,3,3,3
+Responden 63,37,Perempuan,SLTA,SWASTA,3,3,4,4,3,4,4,4,3
+Responden 64,36,Perempuan,SLTA,SWASTA,3,4,4,4,3,3,4,4,4
+Responden 65,31,Perempuan,D3,KARYAWAN HONORER,3,3,3,4,3,3,3,4,3
+Responden 66,26,Perempuan,D3,PNS,3,3,3,4,3,3,3,4,3
+Responden 67,44,Perempuan,D3,PNS,3,3,3,4,3,3,3,4,3
+Responden 68,39,Perempuan,SLTA,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 69,59,Laki-Laki,SLTP,NELAYAN,4,4,3,4,4,4,4,4,4
+Responden 70,-,Perempuan,TAMAT SD,WIRAUSAHA,3,3,3,4,4,4,4,4,4
+Responden 71,62,Laki-Laki,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 72,45,Laki-Laki,TAMAT SD,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 73,22,Perempuan,SLTA,KARYAWAN HONORER,4,3,4,4,4,4,4,4,4
+Responden 74,45,Perempuan,TAMAT SD,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 75,60,Laki-Laki,SLTP,SWASTA,3,3,3,4,3,3,3,4,3
+Responden 76,52,Laki-Laki,SLTA,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 77,32,Laki-Laki,SLTA,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 78,63,Laki-Laki,TAMAT SD,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 79,-,Perempuan,SLTP,BURUH HARIAN,4,4,4,4,4,4,4,4,4
+Responden 80,22,Laki-Laki,SLTA,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 81,39,Laki-Laki,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 82,29,Perempuan,SLTA,WIRAUSAHA,3,4,3,4,4,4,3,4,4
+Responden 83,37,Laki-Laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 84,26,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,3,3,4,4,4
+Responden 85,46,Laki-Laki,TAMAT SD,WIRAUSAHA,4,3,3,4,4,3,3,4,3
+Responden 86,51,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,3,3,3,4,3
+Responden 87,30,Laki-Laki,SLTP,WIRAUSAHA,3,3,3,4,3,3,3,4,3
+Responden 88,46,Laki-Laki,SLTP,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 89,45,Laki-Laki,TAMAT SD,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 90,40,Laki-Laki,TAMAT SD,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 91,60,Laki-Laki,TAMAT SD,SWASTA,3,3,3,4,3,3,3,4,3
+Responden 92,61,Laki-Laki,TAMAT SD,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 93,45,Laki-Laki,TAMAT SD,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 94,41,Laki-Laki,TAMAT SD,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 95,48,Laki-Laki,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 96,63,Laki-Laki,TAMAT SD,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 97,31,Perempuan,SLTA,KARYAWAN HONORER,4,3,3,4,3,3,3,3,4
+Responden 98,33,Laki-Laki,TAMAT SD,SWASTA,3,4,3,4,3,3,3,4,3
+Responden 99,-,Laki-Laki,SLTA,NELAYAN,3,3,4,4,3,4,3,4,3
+Responden 100,33,Laki-Laki,S1,PNS,4,4,3,4,4,4,4,4,4
+Responden 101,37,Perempuan,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 102,39,Laki-Laki,TAMAT SD,SWASTA,4,4,4,4,4,4,4,3,3
+Responden 103,37,Laki-Laki,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 104,35,Perempuan,SLTA,WIRAUSAHA,3,4,4,4,3,3,4,4,3
+Responden 105,33,Laki-Laki,S1,SWASTA,4,4,4,4,4,4,4,4,3
+Responden 106,32,Perempuan,SLTA,SWASTA,3,3,3,4,4,3,3,4,3
+Responden 107,-,Perempuan,TAMAT SD,WIRASWASTA,3,4,4,4,4,4,4,4,3
+Responden 108,42,Perempuan,D3,PNS,3,3,2,4,3,3,3,4,3
+Responden 109,63,Laki-Laki,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 110,23,Laki-Laki,TAMAT SD,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 111,53,Perempuan,TAMAT SD,SWASTA,3,3,4,4,3,3,3,4,3
+Responden 112,51,Laki-Laki,SLTP,NELAYAN,4,4,4,4,3,3,4,4,4
+Responden 113,48,Laki-Laki,SLTA,NELAYAN,3,3,3,4,3,4,3,4,3
+Responden 114,50,Laki-Laki,SLTP,NELAYAN,4,4,3,4,3,3,3,4,4
+Responden 115,42,Laki-Laki,TAMAT SD,WIRAUSAHA,3,3,3,4,3,4,3,4,3
+Responden 116,36,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,3,4,4,4
+Responden 117,47,Laki-Laki,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 118,39,Laki-Laki,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 119,36,Perempuan,TAMAT SD,WIRAUSAHA,3,4,4,4,4,3,3,4,4
+Responden 120,40,Laki-Laki,SLTA,PNS,4,4,4,4,4,4,4,4,4
+Responden 121,-,Laki-Laki,SLTP,SWASTA,1,3,3,4,3,3,3,1,3
+Responden 122,28,Laki-Laki,D3,KARYAWAN HONORER,3,4,4,4,4,4,4,4,4
+Responden 123,27,Perempuan,SLTP,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 124,37,Laki-Laki,SLTA,WIRAUSAHA,3,4,4,4,4,4,4,4,4
+Responden 125,-,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 126,44,Laki-Laki,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 127,45,Perempuan,S1,WIRAUSAHA,3,3,3,4,3,3,4,4,4
+Responden 128,45,Laki-Laki,SLTP,WIRAUSAHA,4,3,3,4,4,3,3,4,4
+Responden 129,54,Laki-Laki,SLTA,WIRAUSAHA,4,3,4,4,3,4,4,3,4
+Responden 130,40,Laki-Laki,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 131,26,Perempuan,S1,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 132,-,Perempuan,D3,PNS,4,3,4,4,3,4,4,4,3
+Responden 133,43,Perempuan,SLTP,SWASTA,3,3,3,4,3,4,3,3,3
+Responden 134,24,Perempuan,D3,SWASTA,3,4,3,4,3,3,3,4,3
+Responden 135,55,Laki-Laki,TAMAT SD,WIRAUSAHA,3,4,4,4,3,3,3,4,4
+Responden 136,59,Laki-Laki,D3,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 137,-,Perempuan,D3,PNS,4,4,3,4,3,4,4,4,4
+Responden 138,27,Perempuan,S1,SWASTA,3,3,3,4,3,3,3,3,3
+Responden 139,-,Laki-Laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 140,30,Laki-Laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 141,66,Laki-Laki,SLTP,WIRAUSAHA,4,4,4,4,3,3,3,4,4
+Responden 142,53,Laki-Laki,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 143,49,Perempuan,S1,PNS,3,3,3,4,3,3,4,4,4
+Responden 144,31,Perempuan,SLTA,SWASTA,3,3,3,4,3,4,4,4,4
+Responden 145,36,Laki-Laki,SLTA,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 146,-,Perempuan,D3,KARYAWAN HONORER,3,4,3,4,3,3,3,4,4
+Responden 147,54,Perempuan,TAMAT SD,SWASTA,3,3,3,4,3,3,4,3,2
+Responden 148,35,Perempuan,SLTA,SWASTA,3,4,4,4,3,3,3,4,4
+Responden 149,31,Laki-Laki,S1,PNS,4,4,4,4,4,4,4,4,4
+Responden 150,36,Perempuan,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 151,34,Laki-Laki,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 152,26,Laki-Laki,S1,KARYAWAN HONORER,3,3,3,4,3,4,3,4,4
+Responden 153,53,Laki-Laki,SLTP,SWASTA,3,3,4,4,3,4,4,4,4
+Responden 154,-,Perempuan,D3,PNS,3,4,4,4,3,3,3,4,3
+Responden 155,25,Laki-Laki,TAMAT SD,SWASTA,4,3,3,4,3,3,3,4,3
+Responden 156,45,Perempuan,TAMAT SD,WIRAUSAHA,3,4,3,4,3,3,3,4,3
+Responden 157,41,Perempuan,SLTA,WIRAUSAHA,3,3,4,4,3,4,4,4,3
+Responden 158,44,Laki-Laki,S1,PNS,3,4,3,4,3,3,4,1,4
+Responden 159,31,Laki-Laki,S1,KARYAWAN HONORER,4,4,4,4,3,4,4,4,4
+Responden 160,30,Perempuan,SLTP,WIRAUSAHA,3,3,4,4,4,3,4,4,3
+Responden 161,31,Laki-Laki,SLTA,TNI,3,4,4,3,3,3,4,3,4
+Responden 162,48,Perempuan,S1,PNS,3,3,3,4,3,3,4,4,4
+Responden 163,33,Laki-Laki,SLTA,PETANI,3,3,3,4,3,3,3,4,3
+Responden 164,35,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,3,4,4,4,3
+Responden 165,53,Laki-Laki,TAMAT SD,WIRAUSAHA,4,4,3,4,3,4,3,3,3
+Responden 166,48,Perempuan,SLTA,SWASTA,3,3,3,4,3,4,3,3,3
+Responden 167,48,Laki-Laki,TAMAT SD,PETANI,4,3,3,4,4,3,3,4,4
+Responden 168,27,Perempuan,D3,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 169,30,Perempuan,SLTP,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 170,40,Perempuan,TAMAT SD,PETANI,3,3,3,4,3,3,3,4,4
+Responden 171,35,Perempuan,S1,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 172,22,Perempuan,SLTA,PELAJAR/MAHASISWA,4,4,4,4,4,4,4,4,4
+Responden 173,50,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 174,50,Laki-Laki,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 175,30,Laki-Laki,TAMAT SD,WIRAUSAHA,3,3,3,4,3,3,3,4,3
+Responden 176,31,Perempuan,SLTA,WIRAUSAHA,3,3,3,3,3,3,4,4,4
+Responden 177,45,Laki-Laki,SLTP,WIRAUSAHA,3,4,3,4,3,4,4,4,4
+Responden 178,35,Laki-Laki,S1,PNS,4,4,3,4,4,4,4,4,4
+Responden 179,42,Laki-Laki,TAMAT SD,SWASTA,4,3,4,4,3,4,4,4,4
+Responden 180,33,Perempuan,D3,KARYAWAN BUMN,3,3,3,4,3,3,3,4,3
+Responden 181,25,Perempuan,D3,WIRAUSAHA,3,3,3,4,3,3,3,4,3
+Responden 182,29,Laki-Laki,D3,KARYAWAN HONORER,4,4,3,4,3,3,3,4,3
+Responden 183,45,Laki-Laki,SLTP,WIRAUSAHA,3,3,3,4,3,3,3,4,3
+Responden 184,37,Perempuan,SLTP,IBU RUMAH TANGGA,3,4,3,4,3,4,4,4,3
+Responden 185,45,Perempuan,TAMAT SD,WIRAUSAHA,3,3,4,4,4,3,3,4,4
+Responden 186,39,Perempuan,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 187,41,Perempuan,D I / II,PNS,4,3,3,4,3,4,4,3,3
+Responden 188,50,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 189,-,Perempuan,SLTA,SWASTA,3,3,3,4,3,3,4,3,3
+Responden 190,22,Laki-Laki,SLTP,WIRAUSAHA,4,4,3,4,3,3,3,4,3
+Responden 191,22,Laki-Laki,D3,KARYAWAN HONORER,3,3,3,4,4,4,4,4,4
+Responden 192,39,Perempuan,D3,PNS,4,4,3,4,4,3,4,3,3
+Responden 193,-,Perempuan,SLTP,WIRAUSAHA,4,3,3,4,3,4,4,4,3
+Responden 194,29,Laki-Laki,D3,KARYAWAN HONORER,4,4,4,4,3,3,3,4,3
+Responden 195,39,Perempuan,D3,PNS,4,4,3,4,4,4,4,4,4
+Responden 196,22,Perempuan,D3,KARYAWAN HONORER,4,3,3,4,3,3,3,4,3
+Responden 197,28,Laki-Laki,D3,KARYAWAN HONORER,3,3,4,4,4,3,3,4,3
+Responden 198,29,Perempuan,D3,KARYAWAN HONORER,3,3,3,3,3,3,3,3,4
+Responden 199,25,Laki-Laki,D3,WIRASWASTA,4,4,4,4,4,4,4,4,4
+Responden 200,26,Laki-Laki,S1,KARYAWAN HONORER,3,3,3,4,3,3,3,4,4
+Responden 201,28,Perempuan,S1,KARYAWAN HONORER,4,3,3,4,3,3,4,4,4
+Responden 202,27,Laki-Laki,D3,KARYAWAN HONORER,3,4,4,4,3,3,4,4,4
+Responden 203,27,Laki-Laki,D3,KARYAWAN HONORER,3,3,3,4,3,3,3,4,4
+Responden 204,31,Perempuan,D3,KARYAWAN HONORER,3,3,3,4,3,3,3,4,4
+Responden 205,28,Perempuan,D3,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 206,33,Laki-Laki,TAMAT SD,PETANI,3,4,3,4,3,3,3,4,4
+Responden 207,43,Laki-Laki,TAMAT SD,KARYAWAN HONORER,3,3,4,4,3,3,3,4,3
+Responden 208,45,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 209,34,Laki-Laki,D3,PNS,3,4,4,4,4,3,4,3,3
+Responden 210,38,Perempuan,D3,PNS,3,4,4,4,3,4,4,3,4
+Responden 211,59,Perempuan,TAMAT SD,WIRAUSAHA,3,4,4,4,3,3,3,4,3
+Responden 212,27,Laki-Laki,S1,KARYAWAN HONORER,3,3,3,4,4,4,4,4,4
+Responden 213,40,Laki-Laki,SLTP,WIRAUSAHA,3,3,3,3,3,3,3,4,4
+Responden 214,22,Perempuan,SLTP,IBU RUMAH TANGGA,3,3,4,4,3,3,4,4,4
+Responden 215,50,Laki-Laki,SLTP,WIRAUSAHA,3,3,3,4,4,3,3,4,4
+Responden 216,25,Perempuan,D3,PNS,3,3,4,4,3,3,4,4,4
+Responden 217,31,Perempuan,S1,PNS,4,4,4,4,4,4,4,4,4
+Responden 218,26,Perempuan,TAMAT SD,SWASTA,3,3,3,4,3,4,3,4,3
+Responden 219,29,Perempuan,SLTA,SWASTA,3,3,3,4,3,3,3,4,3
+Responden 220,-,Perempuan,SLTP,WIRAUSAHA,4,4,4,4,3,3,3,4,3
+Responden 221,47,Laki-Laki,SLTP,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 222,35,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 223,40,Perempuan,TAMAT SD,WIRAUSAHA,3,4,3,4,3,3,3,4,3
+Responden 224,42,Perempuan,D3,PNS,3,4,4,4,4,4,4,4,4
+Responden 225,37,Laki-Laki,SLTA,WIRAUSAHA,3,3,3,4,3,3,4,4,4
+Responden 226,47,Perempuan,TAMAT SD,WIRAUSAHA,4,3,3,4,3,3,3,4,3
+Responden 227,-,Laki-Laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 228,39,Laki-Laki,S2,DOKTER,3,4,4,4,4,4,4,4,4
+Responden 229,27,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 230,53,Laki-Laki,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 231,25,Laki-Laki,S1,PNS,3,3,3,4,3,3,4,3,3
+Responden 232,25,Perempuan,SLTP,WIRAUSAHA,4,3,3,4,3,3,3,4,3
+Responden 233,-,Perempuan,TAMAT SD,PETANI,4,4,4,4,4,4,4,4,4
+Responden 234,36,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,3,3,3,4,3
+Responden 235,-,Perempuan,TAMAT SD,WIRAUSAHA,4,4,3,4,3,4,4,3,3
+Responden 236,45,Perempuan,SLTA,SWASTA,3,4,4,4,4,3,3,4,4
+Responden 237,48,Laki-Laki,D3,SWASTA,4,3,4,4,4,4,4,4,4
+Responden 238,27,Laki-Laki,SLTP,WIRAUSAHA,3,3,3,4,3,4,3,4,3
+Responden 239,-,Laki-Laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 240,35,Laki-Laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 241,40,Perempuan,TAMAT SD,WIRAUSAHA,3,3,3,4,3,3,3,4,4
+Responden 242,43,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 243,26,Perempuan,D3,KARYAWAN HONORER,4,4,4,4,4,3,3,4,4
+Responden 244,38,Perempuan,SLTP,WIRAUSAHA,3,3,4,4,4,3,4,4,4
+Responden 245,29,Perempuan,D3,PNS,4,4,4,4,3,4,4,4,3
+Responden 246,36,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,3,3,3,4,3
+Responden 247,41,Perempuan,SLTA,SWASTA,4,4,4,4,4,4,4,4,3
+Responden 248,32,Perempuan,TAMAT SD,WIRAUSAHA,3,3,3,4,3,3,3,4,4
+Responden 249,30,Perempuan,D3,KARYAWAN HONORER,3,3,3,4,3,4,3,4,4
+Responden 250,30,Perempuan,D3,KARYAWAN HONORER,3,4,3,4,3,4,3,4,4
+Responden 251,47,Perempuan,SLTP,WIRAUSAHA,3,4,4,4,4,4,4,4,4
+Responden 252,37,Laki-Laki,SLTA,SWASTA,4,4,3,4,3,3,4,4,3
+Responden 253,38,Perempuan,SLTA,SWASTA,4,4,3,4,4,4,4,3,3
+Responden 254,36,Laki-Laki,SLTA,WIRAUSAHA,3,3,3,4,3,3,3,4,2
+Responden 255,-,Perempuan,D3,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 256,-,Perempuan,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 257,23,Laki-Laki,SLTA,NELAYAN,3,3,3,4,3,4,4,4,4
+Responden 258,26,Perempuan,D3,PNS,4,4,3,4,4,4,4,4,4
+Responden 259,37,Perempuan,S1,WIRAUSAHA,3,3,3,4,4,3,4,4,4
+Responden 260,36,Perempuan,TAMAT SD,WIRAUSAHA,3,3,3,4,3,3,3,4,3
+Responden 261,-,Perempuan,SLTA,WIRAUSAHA,3,4,3,4,3,3,4,4,3
+Responden 262,53,Laki-Laki,TAMAT SD,WIRAUSAHA,3,3,3,4,3,3,3,4,3
+Responden 263,27,Perempuan,TAMAT SD,WIRAUSAHA,4,3,4,4,4,3,4,4,3
+Responden 264,22,Perempuan,SLTA,SWASTA,4,3,3,4,4,4,3,4,3
+Responden 265,34,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,3,3,3,4,3
+Responden 266,36,Laki-Laki,D3,PNS,3,4,4,4,4,4,4,4,3
+Responden 267,37,Perempuan,S1,KARYAWAN HONORER,3,3,3,4,4,4,4,3,4
+Responden 268,33,Laki-Laki,D3,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 269,36,Laki-Laki,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 270,34,Perempuan,D3,PNS,3,3,3,4,4,4,4,4,4
+Responden 271,21,Perempuan,SLTA,PELAJAR/MAHASISWA,3,3,2,4,3,3,3,4,3
+Responden 272,29,Perempuan,D3,KARYAWAN HONORER,3,4,3,4,3,3,3,4,3
+Responden 273,27,Perempuan,D3,KARYAWAN HONORER,3,4,3,4,4,3,3,4,3
+Responden 274,33,Perempuan,TAMAT SD,WIRAUSAHA,3,3,3,4,3,3,3,4,3
+Responden 275,35,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,3,4,4,3
+Responden 276,28,Perempuan,D3,KARYAWAN HONORER,3,4,3,4,4,4,3,4,4
+Responden 277,42,Perempuan,S2,PNS,4,4,4,4,4,4,4,4,4
+Responden 278,27,Perempuan,SLTP,SWASTA,3,3,3,4,3,3,3,4,3
+Responden 279,45,Laki-Laki,SLTP,WIRAUSAHA,4,4,3,4,3,3,3,3,4
+Responden 280,43,Perempuan,TAMAT SD,WIRAUSAHA,3,4,3,4,3,3,3,4,3
+Responden 281,22,Laki-Laki,SLTA,WIRAUSAHA,4,4,4,4,3,4,3,3,4
+Responden 282,31,Perempuan,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 283,29,Perempuan,TAMAT SD,WIRAUSAHA,4,4,3,4,3,3,3,4,4
+Responden 284,50,Perempuan,SLTP,WIRAUSAHA,3,3,4,4,3,3,4,4,3
+Responden 285,29,Laki-Laki,S1,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 286,37,Perempuan,TAMAT SD,WIRAUSAHA,3,3,3,4,3,3,3,4,3
+Responden 287,23,Perempuan,D3,PNS,3,3,3,4,3,3,3,4,3
+Responden 288,32,Perempuan,D3,KARYAWAN HONORER,4,4,3,4,3,3,3,4,3
+Responden 289,23,Perempuan,S1,KARYAWAN HONORER,3,3,3,4,3,3,3,4,3
+Responden 290,60,Perempuan,TAMAT SD,WIRAUSAHA,4,4,3,4,3,4,3,3,3
+Responden 291,38,Laki-Laki,SLTP,SWASTA,3,3,3,4,3,3,3,4,4
+Responden 292,29,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,3,3,4,4,4
+Responden 293,28,Perempuan,D3,PNS,4,3,3,4,3,3,4,4,4
+Responden 294,34,Laki-Laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 295,21,Laki-Laki,SLTA,WIRAUSAHA,3,3,3,4,3,3,3,4,4
+Responden 296,33,Laki-Laki,SLTA,PETANI,3,3,3,4,3,3,4,4,3
+Responden 297,37,Laki-Laki,SLTA,KARYAWAN HONORER,3,3,3,4,3,3,3,3,3
+Responden 298,31,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,4,3,4,4,3
+Responden 299,42,Perempuan,TAMAT SD,PETANI,3,3,3,4,3,3,4,4,3
+Responden 300,38,Laki-Laki,S1,SWASTA,3,3,3,4,4,3,3,4,3
+Responden 301,28,Perempuan,SLTP,IBU RUMAH TANGGA,3,3,3,4,3,3,3,4,4
+Responden 302,33,Laki-Laki,SLTA,SWASTA,3,3,3,4,3,3,3,4,3
+Responden 303,40,Laki-Laki,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 304,50,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 305,30,Laki-Laki,D3,PNS,3,3,3,4,3,3,3,4,3
+Responden 306,30,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,3,3,3,4,3
+Responden 307,40,Perempuan,SLTP,PETANI,4,3,3,4,3,4,4,4,4
+Responden 308,43,Laki-Laki,SLTA,SWASTA,4,4,4,4,3,4,4,4,4
+Responden 309,32,Perempuan,TAMAT SD,WIRAUSAHA,3,3,3,4,3,3,3,3,3
+Responden 310,43,Laki-Laki,TAMAT SD,SWASTA,3,3,3,4,3,3,3,4,4
+Responden 311,55,Perempuan,SLTP,WIRAUSAHA,3,3,4,4,3,4,3,4,3
+Responden 312,60,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,3,3,4,4,3
+Responden 313,39,Laki-Laki,TAMAT SD,WIRAUSAHA,4,3,3,2,3,3,3,4,3
+Responden 314,-,Laki-Laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 315,45,Laki-Laki,TAMAT SD,WIRAUSAHA,4,3,3,4,3,3,4,3,4
+Responden 316,35,Perempuan,S1,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 317,33,Perempuan,SLTA,WIRAUSAHA,4,3,3,4,3,3,3,4,3
+Responden 318,38,Laki-Laki,SLTA,WIRAUSAHA,4,3,3,4,3,4,4,4,4
+Responden 319,28,Perempuan,D3,KARYAWAN HONORER,3,4,3,4,4,4,4,4,4
+Responden 320,38,Perempuan,SLTP,IBU RUMAH TANGGA,4,3,4,4,4,3,3,3,3
+Responden 321,34,Perempuan,S2,PNS,4,4,4,4,4,4,4,4,4
+Responden 322,34,Perempuan,S1,WIRAUSAHA,3,3,4,4,3,3,3,4,4
+Responden 323,43,Laki-Laki,SLTP,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 324,50,Perempuan,TAMAT SD,WIRAUSAHA,3,3,3,4,3,3,3,4,4
+Responden 325,52,Perempuan,TAMAT SD,IBU RUMAH TANGGA,4,4,4,4,4,4,4,4,4
+Responden 326,30,Perempuan,SLTP,WIRAUSAHA,3,3,3,4,3,3,4,4,4
+Responden 327,28,Perempuan,SLTP,WIRAUSAHA,3,3,3,4,3,3,4,4,3
+Responden 328,21,Laki-Laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 329,32,Perempuan,SLTA,IBU RUMAH TANGGA,4,3,4,4,4,4,4,4,4
+Responden 330,40,Perempuan,SLTP,IBU RUMAH TANGGA,3,3,3,4,3,4,4,4,3
+Responden 331,50,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 332,34,Laki-Laki,SLTP,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 333,31,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 334,37,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 335,32,Perempuan,S1,KARYAWAN HONORER,3,3,3,4,3,3,3,4,3
+Responden 336,31,Perempuan,S1,KARYAWAN HONORER,4,3,4,4,4,4,4,3,3
+Responden 337,39,Laki-Laki,SLTA,SWASTA,4,3,3,3,4,3,3,3,4
+Responden 338,44,Perempuan,TAMAT SD,WIRAUSAHA,4,4,3,4,4,3,3,4,3
+Responden 339,31,Perempuan,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 340,27,Perempuan,S1,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 341,54,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 342,26,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 343,40,Laki-Laki,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 344,39,Perempuan,TAMAT SD,WIRAUSAHA,4,4,3,4,4,3,3,4,4
+Responden 345,68,Laki-Laki,TAMAT SD,NELAYAN,3,4,4,4,4,3,4,4,4
+Responden 346,40,Laki-Laki,SLTA,SWASTA,4,4,3,4,4,4,4,4,3
+Responden 347,39,Perempuan,SLTP,SWASTA,3,3,3,4,3,4,3,4,4
+Responden 348,35,Perempuan,TAMAT SD,WIRAUSAHA,3,3,3,4,3,3,3,4,3
+Responden 349,34,Perempuan,SLTP,SWASTA,3,3,3,4,3,4,3,4,3
+Responden 350,27,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 351,48,Perempuan,TAMAT SD,WIRAUSAHA,3,3,4,4,3,3,4,4,3
+Responden 352,32,Perempuan,S1,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 353,28,Perempuan,S1,WIRAUSAHA,3,3,3,4,3,4,4,4,3
+Responden 354,45,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 355,26,Perempuan,SLTP,WIRAUSAHA,4,3,4,4,4,4,4,4,4
+Responden 356,48,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 357,29,Perempuan,SLTA,IBU RUMAH TANGGA,4,4,4,4,4,4,4,4,4
+Responden 358,32,Perempuan,D3,SWASTA,3,3,4,4,3,4,4,4,3
+Responden 359,32,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 360,41,Perempuan,SLTA,KARYAWAN HONORER,3,4,3,4,3,3,3,4,3
+Responden 361,52,Perempuan,SLTA,KARYAWAN HONORER,3,3,3,4,3,3,3,4,3
+Responden 362,40,Laki-Laki,SLTP,SWASTA,3,3,3,4,3,3,3,4,3
+Responden 363,40,Laki-Laki,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 364,49,Laki-Laki,S1,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 365,48,Perempuan,TAMAT SD,PETANI,4,4,4,4,4,4,4,4,4
+Responden 366,18,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 367,35,Perempuan,D3,PNS,3,3,3,4,3,3,3,4,3
+Responden 368,18,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 369,27,Laki-Laki,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 370,48,Perempuan,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 371,29,Laki-Laki,S1,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 372,41,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 373,32,Perempuan,S1,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 374,50,Perempuan,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 375,57,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,3,4,3
+Responden 376,31,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 377,-,Perempuan,SLTA,PETANI,4,4,4,4,4,4,4,4,4
+Responden 378,40,Laki-Laki,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 379,25,Perempuan,S1,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 380,27,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,4,4,4,4,4
+Responden 381,20,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,3,3,3,4,3
+Responden 382,-,Laki-Laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 383,-,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 384,-,Laki-Laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 385,33,Laki-Laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 386,31,Perempuan,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 387,-,Laki-Laki,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 388,20,Perempuan,SLTA,PELAJAR/MAHASISWA,4,4,4,4,4,4,4,4,4
+Responden 389,-,Laki-Laki,SLTA,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 390,46,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 391,50,Perempuan,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 392,20,Perempuan,SLTA,PELAJAR/MAHASISWA,4,3,3,4,3,4,3,4,4
+Responden 393,25,Perempuan,D3,WIRAUSAHA,4,3,3,4,3,3,3,4,3
+Responden 394,28,Perempuan,D3,WIRAUSAHA,3,3,3,4,4,3,3,4,4
+Responden 395,21,Perempuan,SLTA,PELAJAR/MAHASISWA,4,4,4,4,4,4,4,4,4
+Responden 396,33,Perempuan,S1,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 397,37,Laki-Laki,TAMAT SD,SWASTA,3,3,3,3,3,3,3,4,3
+Responden 398,19,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 399,32,Perempuan,SLTA,SWASTA,3,4,3,4,3,3,3,4,3
+Responden 400,-,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 401,23,Laki-Laki,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 402,38,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 403,-,Perempuan,SLTP,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 404,-,Perempuan,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 405,-,Laki-Laki,SLTA,SWASTA,3,3,3,4,3,3,3,3,3
+Responden 406,-,Perempuan,SLTP,SWASTA,3,3,3,4,3,3,3,4,3
+Responden 407,-,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,3,3,3,4,3
+Responden 408,34,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,3,4,4
+Responden 409,38,Perempuan,S1,SWASTA,3,3,3,4,3,3,3,4,3
+Responden 410,28,Laki-Laki,D3,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 411,34,Perempuan,S1,SWASTA,3,4,3,4,4,4,4,4,4
+Responden 412,41,Perempuan,SLTA,KARYAWAN HONORER,3,4,4,4,4,4,4,4,4
+Responden 413,21,Perempuan,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 414,-,Laki-Laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 415,20,Perempuan,SLTA,KARYAWAN HONORER,4,4,4,4,4,4,3,4,4
+Responden 416,29,Perempuan,SLTA,WIRAUSAHA,3,4,3,4,3,3,3,4,3
+Responden 417,-,Perempuan,S1,PNS,4,4,4,4,4,4,4,4,4
+Responden 418,25,Perempuan,D3,PNS,3,4,3,4,3,3,3,4,3
+Responden 419,27,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 420,25,Perempuan,SLTA,IBU RUMAH TANGGA,3,4,3,4,3,3,3,4,3
+Responden 421,38,Perempuan,SLTA,SWASTA,4,4,3,4,3,3,3,4,3
+Responden 422,43,Perempuan,D3,PNS,3,3,3,4,3,3,3,4,3
+Responden 423,28,Perempuan,SLTA,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 424,65,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 425,26,Laki-Laki,D3,SWASTA,3,3,3,3,3,4,4,4,4
+Responden 426,57,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 427,22,Laki-Laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 428,-,Laki-Laki,TAMAT SD,SWASTA,3,4,4,4,3,4,4,4,4
+Responden 429,-,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 430,-,Laki-Laki,SLTA,SWASTA,4,4,4,4,4,3,4,4,2
+Responden 431,45,Perempuan,TAMAT SD,IBU RUMAH TANGGA,4,4,4,4,4,4,4,4,4
+Responden 432,45,Perempuan,TAMAT SD,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 433,25,Laki-Laki,S1,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 434,58,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 435,-,Perempuan,S1,DOKTER,4,4,4,4,4,4,4,4,4
+Responden 436,-,Perempuan,TAMAT SD,WIRAUSAHA,3,3,3,4,3,3,3,4,3
+Responden 437,47,Laki-Laki,TAMAT SD,NELAYAN,3,3,3,4,3,4,3,4,3
+Responden 438,-,Perempuan,D3,PNS,3,3,4,4,4,4,4,4,4
+Responden 439,24,Perempuan,SLTA,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 440,62,Laki-Laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 441,23,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 442,-,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 443,40,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 444,18,Laki-Laki,SLTA,PELAJAR/MAHASISWA,4,4,4,4,4,4,4,4,4
+Responden 445,34,Perempuan,SLTA,SWASTA,3,3,3,4,3,3,3,4,3
+Responden 446,-,Perempuan,S1,PNS,3,3,3,4,3,4,4,4,4
+Responden 447,37,Laki-Laki,TAMAT SD,WIRAUSAHA,3,3,3,4,3,3,3,4,3
+Responden 448,-,Perempuan,S1,WIRAUSAHA,4,4,4,4,4,3,3,4,3
+Responden 449,32,Laki-Laki,S1,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 450,47,Laki-Laki,TAMAT SD,WIRAUSAHA,3,4,4,4,3,4,4,4,4
+Responden 451,33,Laki-Laki,D3,PNS,3,3,3,3,3,3,3,4,3
+Responden 452,40,Perempuan,D3,PNS,3,3,3,3,3,3,3,4,3
+Responden 453,30,Perempuan,D3,PNS,4,4,4,4,4,3,3,4,4
+Responden 454,40,Perempuan,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 455,36,Perempuan,SLTA,WIRASWASTA,3,3,3,4,4,4,4,4,4
+Responden 456,37,Perempuan,TAMAT SD,WIRAUSAHA,4,4,3,4,3,4,4,4,4
+Responden 457,25,Laki-Laki,SLTA,PETANI,3,3,3,4,3,4,4,4,3
+Responden 458,-,Laki-Laki,S1,SWASTA,3,3,3,4,3,3,3,4,3
+Responden 459,33,Perempuan,D3,IBU RUMAH TANGGA,4,3,3,4,4,4,4,4,4
+Responden 460,-,Perempuan,TAMAT SD,SWASTA,3,3,3,4,3,3,3,4,3
+Responden 461,32,Perempuan,SLTA,SWASTA,3,3,3,4,3,3,3,4,4
+Responden 462,40,Laki-Laki,SLTA,PNS,3,3,3,4,3,3,3,4,3
+Responden 463,59,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,3,3,3,3
+Responden 464,29,Perempuan,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 465,31,Perempuan,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 466,23,Perempuan,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 467,28,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 468,-,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 469,28,Laki-Laki,S1,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 470,29,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 471,42,Laki-Laki,S1,WIRAUSAHA,3,3,3,4,3,3,3,4,3
+Responden 472,34,Perempuan,D3,WIRAUSAHA,3,4,4,4,4,4,3,4,3
+Responden 473,38,Laki-Laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 474,28,Perempuan,S1,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 475,34,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 476,47,Laki-Laki,TAMAT SD,SWASTA,3,3,3,4,3,3,3,4,3
+Responden 477,45,Laki-Laki,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 478,41,Perempuan,S2,PNS,3,3,4,4,4,3,3,4,3
+Responden 479,-,Perempuan,SLTA,PELAJAR/MAHASISWA,4,4,4,4,4,4,4,4,4
+Responden 480,31,Perempuan,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 481,44,Laki-Laki,SLTP,KARYAWAN HONORER,4,4,4,4,3,3,3,4,3
+Responden 482,31,Perempuan,SLTA,KARYAWAN HONORER,3,3,3,4,3,3,3,4,3
+Responden 483,-,Laki-Laki,D3,SWASTA,3,3,3,4,3,4,4,4,3
+Responden 484,32,Laki-Laki,SLTA,WIRAUSAHA,3,3,4,4,3,3,4,4,3
+Responden 485,31,Laki-Laki,SLTA,PETANI,4,4,4,4,4,4,4,4,4
+Responden 486,36,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 487,20,Laki-Laki,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 488,27,Perempuan,D3,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 489,31,Perempuan,TAMAT SD,WIRAUSAHA,3,3,3,4,3,3,3,4,3
+Responden 490,35,Perempuan,S1,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 491,40,Perempuan,TAMAT SD,PETANI,4,3,3,4,3,3,3,4,3
+Responden 492,18,Laki-Laki,SLTA,SWASTA,3,3,3,4,3,4,3,4,3
+Responden 493,36,Laki-Laki,S1,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 494,36,Laki-Laki,S1,PNS,3,3,3,3,3,3,3,4,3
+Responden 495,40,Perempuan,TAMAT SD,PETANI,3,4,4,4,4,3,3,4,3
+Responden 496,40,Laki-Laki,SLTA,PETANI,4,4,3,4,4,4,4,4,4
+Responden 497,35,Perempuan,S1,PNS,4,4,4,4,4,4,4,4,4
+Responden 498,45,Laki-Laki,TAMAT SD,TNI,4,4,4,4,4,4,4,4,4
+Responden 499,40,Perempuan,S1,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 500,28,Laki-Laki,TAMAT SD,SWASTA,3,4,3,4,3,3,4,4,3
+Responden 501,39,Laki-Laki,SLTA,SWASTA,4,3,3,4,3,4,4,4,4
+Responden 502,33,Laki-Laki,S1,SWASTA,4,4,4,4,3,4,4,4,4
+Responden 503,38,Perempuan,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 504,40,Perempuan,TAMAT SD,IBU RUMAH TANGGA,4,4,4,4,4,4,4,4,4
+Responden 505,43,Laki-Laki,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 506,38,Perempuan,D3,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 507,35,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 508,29,Laki-Laki,D3,PNS,3,3,3,4,3,3,3,3,3
+Responden 509,30,Laki-Laki,S1,SWASTA,3,3,3,4,3,3,3,3,4
+Responden 510,27,Perempuan,S1,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 511,30,Perempuan,S1,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 512,34,Perempuan,TAMAT SD,WIRAUSAHA,3,3,4,4,3,3,3,4,3
+Responden 513,27,Perempuan,SLTA,SWASTA,3,4,4,4,4,3,4,4,4
+Responden 514,47,Perempuan,S1,KARYAWAN HONORER,4,4,3,4,3,3,4,4,3
+Responden 515,-,Laki-Laki,D3,KARYAWAN HONORER,3,3,3,4,3,3,3,4,3
+Responden 516,29,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 517,39,Perempuan,SLTA,PNS,4,3,3,4,3,3,3,3,3
+Responden 518,42,Laki-Laki,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 519,-,Laki-Laki,SLTA,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 520,-,Laki-Laki,D3,KARYAWAN HONORER,3,3,3,4,3,4,3,3,4
+Responden 521,46,Perempuan,SLTP,SWASTA,4,4,4,4,3,4,3,4,3
+Responden 522,25,Laki-Laki,SLTA,SWASTA,4,4,3,4,4,4,4,4,3
+Responden 523,-,Laki-Laki,SLTA,SWASTA,4,4,4,4,3,4,3,4,4
+Responden 524,50,Laki-Laki,SLTA,SWASTA,3,3,3,4,3,4,4,4,4
+Responden 525,37,Perempuan,SLTA,WIRAUSAHA,3,4,3,4,3,4,3,4,4
+Responden 526,30,Perempuan,SLTA,SWASTA,3,3,4,4,3,3,4,4,4
+Responden 527,45,Perempuan,S1,PNS,3,3,3,4,3,3,3,4,4
+Responden 528,33,Perempuan,D3,PNS,3,3,3,4,3,3,3,4,3
+Responden 529,28,Perempuan,S1,GURU,3,3,3,4,3,3,4,4,4
+Responden 530,26,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 531,31,Perempuan,D3,KARYAWAN HONORER,3,3,3,4,3,3,3,4,3
+Responden 532,24,Laki-Laki,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 533,37,Laki-Laki,S1,SWASTA,3,3,3,4,3,3,3,4,4
+Responden 534,28,Perempuan,SLTA,SWASTA,3,3,3,4,3,4,4,4,3
+Responden 535,38,Laki-Laki,TAMAT SD,WIRAUSAHA,4,4,4,4,3,3,3,4,3
+Responden 536,21,Perempuan,SLTA,WIRAUSAHA,3,4,4,4,3,4,4,4,4
+Responden 537,24,Laki-Laki,SLTA,WIRAUSAHA,3,3,3,4,3,3,3,4,3
+Responden 538,33,Perempuan,S1,SWASTA,4,3,3,4,3,3,3,4,4
+Responden 539,26,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,3,4,4,4,4
+Responden 540,29,Laki-Laki,SLTA,PETANI,4,4,3,4,3,4,4,4,3
+Responden 541,36,Laki-Laki,SLTA,KARYAWAN HONORER,3,3,4,4,3,4,4,4,3
+Responden 542,32,Perempuan,D3,PNS,3,3,3,4,3,3,3,4,3
+Responden 543,34,Perempuan,D3,KARYAWAN HONORER,3,3,3,4,3,3,3,4,3
+Responden 544,30,Perempuan,D3,KARYAWAN HONORER,3,3,3,4,3,3,4,4,3
+Responden 545,31,Perempuan,S1,KARYAWAN HONORER,3,3,3,4,3,4,4,3,3
+Responden 546,29,Laki-Laki,S1,PNS,3,3,3,4,3,3,3,4,3
+Responden 547,36,Laki-Laki,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 548,47,Perempuan,SLTP,WIRAUSAHA,4,3,3,4,3,3,3,4,3
+Responden 549,29,Laki-Laki,TAMAT SD,WIRAUSAHA,4,3,3,4,3,3,3,4,3
+Responden 550,36,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 551,31,Perempuan,SLTA,KARYAWAN HONORER,4,3,3,4,4,4,4,4,4
+Responden 552,39,Perempuan,TAMAT SD,WIRAUSAHA,3,4,4,4,3,4,4,4,4
+Responden 553,47,Laki-Laki,SLTA,SWASTA,3,3,4,4,3,4,4,4,4
+Responden 554,47,Laki-Laki,TAMAT SD,PETANI,3,4,3,4,3,3,3,4,3
+Responden 555,49,Perempuan,TAMAT SD,SWASTA,3,3,3,4,3,4,4,4,4
+Responden 556,35,Perempuan,SLTP,PETANI,3,3,3,4,3,3,3,4,3
+Responden 557,31,Perempuan,SLTA,KARYAWAN HONORER,3,4,3,4,3,3,4,4,4
+Responden 558,41,Perempuan,TAMAT SD,WIRAUSAHA,3,3,4,4,3,3,3,4,3
+Responden 559,41,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 560,43,Perempuan,TAMAT SD,IBU RUMAH TANGGA,4,4,4,4,4,4,4,4,4
+Responden 561,45,Perempuan,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 562,56,Laki-Laki,SLTA,SWASTA,3,3,3,4,3,3,3,4,3
+Responden 563,29,Perempuan,S1,KARYAWAN HONORER,3,4,4,4,3,4,3,4,4
+Responden 564,42,Laki-Laki,SLTP,WIRAUSAHA,3,3,4,4,3,4,4,4,4
+Responden 565,43,Perempuan,SLTP,WIRAUSAHA,3,3,3,4,3,4,3,4,3
+Responden 566,37,Laki-Laki,S1,WIRAUSAHA,3,3,3,4,3,4,3,3,3
+Responden 567,41,Perempuan,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 568,29,Perempuan,D3,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 569,27,Perempuan,D3,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 570,33,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,3,4,4,4,3
+Responden 571,34,Perempuan,D3,WIRAUSAHA,3,3,4,4,4,3,4,3,4
+Responden 572,35,Laki-Laki,TAMAT SD,SWASTA,3,3,3,4,3,3,4,4,3
+Responden 573,32,Perempuan,S1,PNS,3,3,3,4,3,3,4,4,3
+Responden 574,39,Laki-Laki,S1,WIRAUSAHA,4,4,3,4,4,4,4,4,4
+Responden 575,51,Perempuan,S1,PNS,3,3,3,4,4,4,4,4,3
+Responden 576,23,Perempuan,D3,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 577,27,Laki-Laki,TAMAT SD,SWASTA,4,4,3,4,3,4,4,4,4
+Responden 578,38,Perempuan,S1,PNS,3,3,3,4,3,3,3,4,3
+Responden 579,34,Perempuan,D3,PNS,4,3,3,4,3,3,3,4,3
+Responden 580,26,Perempuan,S1,DOKTER,4,4,3,4,4,4,4,4,4
+Responden 581,21,Perempuan,SLTA,PELAJAR/MAHASISWA,3,3,3,4,3,3,3,4,3
+Responden 582,42,Perempuan,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 583,23,Perempuan,TAMAT SD,IBU RUMAH TANGGA,3,3,3,4,3,4,4,4,4
+Responden 584,24,Perempuan,S1,DOKTER,4,4,4,4,4,4,4,4,4
+Responden 585,38,Perempuan,TAMAT SD,SWASTA,3,3,3,4,4,3,3,4,4
+Responden 586,34,Perempuan,TAMAT SD,IBU RUMAH TANGGA,3,3,3,4,3,3,3,4,4
+Responden 587,28,Perempuan,D3,KARYAWAN HONORER,3,4,3,4,3,3,3,3,3
+Responden 588,43,Laki-Laki,SLTP,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 589,40,Perempuan,TAMAT SD,PETANI,3,4,3,4,3,3,3,4,4
+Responden 590,28,Laki-Laki,SLTA,SWASTA,3,3,2,4,3,3,3,4,3
+Responden 591,54,Laki-Laki,SLTA,SWASTA,4,3,3,4,3,3,3,4,3
+Responden 592,53,Laki-Laki,SLTP,WIRAUSAHA,3,3,4,4,3,4,4,4,4
+Responden 593,30,Perempuan,D3,PNS,4,4,3,4,3,3,4,4,3
+Responden 594,38,Perempuan,TAMAT SD,IBU RUMAH TANGGA,4,4,4,4,3,3,3,4,3
+Responden 595,24,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,4,3,3,4,3
+Responden 596,54,Perempuan,TAMAT SD,IBU RUMAH TANGGA,3,3,3,4,3,3,3,4,3
+Responden 597,53,Perempuan,TAMAT SD,WIRAUSAHA,3,3,3,4,3,3,4,4,3
+Responden 598,32,Perempuan,D3,PNS,3,4,3,4,3,4,3,4,3
+Responden 599,34,Perempuan,D3,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 600,23,Perempuan,SLTA,IBU RUMAH TANGGA,3,3,3,4,3,3,3,4,4
+Responden 601,47,Perempuan,SLTP,WIRAUSAHA,3,3,3,4,3,3,3,3,3
+Responden 602,38,Laki-Laki,SLTA,WIRAUSAHA,4,3,4,4,4,3,3,4,4
+Responden 603,53,Perempuan,SLTP,WIRAUSAHA,4,4,3,4,3,3,3,4,4
+Responden 604,23,Perempuan,D3,KARYAWAN HONORER,4,3,3,4,4,3,4,4,4
+Responden 605,35,Laki-Laki,D3,WIRASWASTA,4,3,4,4,3,3,3,3,4
+Responden 606,29,Perempuan,D3,KARYAWAN HONORER,3,3,2,4,3,3,3,3,4
+Responden 607,30,Perempuan,D3,KARYAWAN HONORER,4,4,4,4,4,3,3,3,4
+Responden 608,24,Perempuan,S1,KARYAWAN HONORER,3,3,3,4,3,3,3,3,4
+Responden 609,26,Laki-Laki,D3,PNS,3,3,3,4,3,3,3,3,4
+Responden 610,29,Perempuan,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 611,23,Perempuan,S1,PELAJAR/MAHASISWA,3,3,3,4,3,3,3,3,3
+Responden 612,48,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,3,3,4,3,4
+Responden 613,27,Laki-Laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,3,4
+Responden 614,67,Perempuan,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 615,22,Laki-Laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 616,29,Laki-Laki,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 617,28,Laki-Laki,SLTP,SWASTA,3,3,3,4,3,3,3,3,4
+Responden 618,24,Perempuan,S1,PELAJAR/MAHASISWA,4,4,4,4,4,4,4,4,4
+Responden 619,32,Laki-Laki,SLTA,WIRAUSAHA,4,3,3,4,3,3,3,3,4
+Responden 620,39,Perempuan,TAMAT SD,SWASTA,3,3,3,4,3,3,3,3,4
+Responden 621,41,Perempuan,TAMAT SD,SWASTA,3,3,3,4,3,3,3,3,3
+Responden 622,37,Perempuan,S1,KARYAWAN HONORER,3,3,3,4,3,3,3,3,3
+Responden 623,21,Laki-Laki,SLTA,SWASTA,3,3,4,4,3,3,4,4,4
+Responden 624,25,Perempuan,D3,PNS,3,3,3,4,3,3,3,3,3
+Responden 625,53,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 626,35,Laki-Laki,S1,PNS,4,4,4,4,4,4,4,4,4
+Responden 627,42,Laki-Laki,S1,SWASTA,3,3,3,4,3,3,3,3,4
+Responden 628,35,Perempuan,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 629,38,Laki-Laki,SLTA,SWASTA,3,4,4,4,4,3,4,4,4
+Responden 630,48,Perempuan,TAMAT SD,SWASTA,3,3,3,4,3,3,3,3,4
+Responden 631,25,Perempuan,TAMAT SD,SWASTA,4,3,4,3,3,3,4,3,4
+Responden 632,56,Perempuan,SLTP,WIRAUSAHA,3,4,3,4,3,3,3,3,4
+Responden 633,35,Perempuan,SLTA,KARYAWAN HONORER,3,3,3,4,3,3,3,3,4
+Responden 634,23,Perempuan,SLTA,SWASTA,3,4,3,4,3,3,3,3,4
+Responden 635,35,Laki-Laki,S1,SWASTA,3,3,3,3,3,3,3,3,4
+Responden 636,28,Laki-Laki,D3,KARYAWAN HONORER,3,3,3,4,3,3,3,4,4
+Responden 637,42,Laki-Laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 638,40,Laki-Laki,TAMAT SD,PETANI,4,4,3,4,4,3,3,3,4
+Responden 639,48,Perempuan,SLTP,WIRAUSAHA,4,4,3,4,4,4,4,4,3
+Responden 640,38,Perempuan,S1,GURU,4,4,4,4,4,4,4,4,4
+Responden 641,45,Laki-Laki,TAMAT SD,TNI,3,3,3,4,3,3,3,3,3
+Responden 642,33,Laki-Laki,SLTP,PETANI,4,3,3,4,4,3,4,3,4
+Responden 643,22,Laki-Laki,TAMAT SD,SWASTA,3,3,4,3,3,3,3,3,3
+Responden 644,44,Laki-Laki,S1,PNS,3,3,3,4,3,4,4,4,4
+Responden 645,26,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,3,3,3,3,4
+Responden 646,33,Perempuan,TAMAT SD,SWASTA,4,4,3,4,4,4,4,4,4
+Responden 647,25,Laki-Laki,SLTA,PETANI,3,3,3,3,3,3,3,3,3
+Responden 648,29,Perempuan,S1,KARYAWAN HONORER,3,3,3,4,3,3,3,3,3
+Responden 649,28,Laki-Laki,S1,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 650,28,Laki-Laki,S1,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 651,24,Perempuan,S1,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 652,28,Perempuan,D3,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 653,28,Laki-Laki,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 654,32,Perempuan,TAMAT SD,SWASTA,3,3,3,3,3,3,3,3,4
+Responden 655,43,Perempuan,S1,KARYAWAN HONORER,3,3,3,4,3,3,3,3,4
+Responden 656,28,Perempuan,SLTA,IBU RUMAH TANGGA,3,3,3,4,3,3,3,3,4
+Responden 657,32,Perempuan,TAMAT SD,WIRAUSAHA,4,4,3,4,4,3,3,4,4
+Responden 658,65,Laki-Laki,TAMAT SD,SWASTA,3,3,4,4,3,4,4,4,4
+Responden 659,35,Perempuan,D3,PNS,3,3,3,4,3,3,3,3,3
+Responden 660,40,Perempuan,D3,WIRAUSAHA,3,3,3,4,3,3,3,3,4
+Responden 661,40,Laki-Laki,SLTA,WIRAUSAHA,3,4,3,4,3,3,4,4,4
+Responden 662,37,Laki-Laki,SLTP,SWASTA,3,4,3,4,3,4,4,4,4
+Responden 663,42,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,3,3,3,3,4
+Responden 664,33,Laki-Laki,D3,PNS,4,4,3,4,3,3,3,3,4
+Responden 665,40,Laki-Laki,D3,PNS,3,3,3,4,3,3,3,3,4
+Responden 666,39,Perempuan,S1,PNS,3,3,3,4,3,3,3,3,4
+Responden 667,53,Laki-Laki,TAMAT SD,PETANI,3,3,4,2,3,4,3,4,4
+Responden 668,76,Perempuan,TAMAT SD,PETANI,3,3,3,4,3,3,3,4,3
+Responden 669,32,Laki-Laki,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 670,40,Laki-Laki,SLTP,NELAYAN,3,4,3,4,4,4,4,4,4
+Responden 671,39,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 672,32,Laki-Laki,D3,KARYAWAN HONORER,3,3,3,4,3,3,3,3,3
+Responden 673,36,Laki-Laki,S1,SWASTA,3,3,3,4,3,3,3,3,4
+Responden 674,26,Laki-Laki,S1,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 675,30,Perempuan,S1,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 676,40,Perempuan,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 677,36,Laki-Laki,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 678,30,Perempuan,S1,KARYAWAN HONORER,4,3,4,4,4,3,3,4,4
+Responden 679,52,Laki-Laki,TAMAT SD,PETANI,4,4,4,4,4,4,4,4,4
+Responden 680,38,Perempuan,TAMAT SD,WIRAUSAHA,3,4,4,4,3,4,4,4,4
+Responden 681,40,Perempuan,S1,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 682,59,Laki-Laki,S1,PNS,3,3,3,4,3,4,4,3,3
+Responden 683,37,Perempuan,TAMAT SD,SWASTA,3,3,3,4,3,3,3,3,3
+Responden 684,45,Perempuan,S2,PNS,4,4,4,4,3,3,4,4,4
+Responden 685,27,Perempuan,D3,PNS,3,3,3,4,3,3,3,3,3
+Responden 686,29,Laki-Laki,SLTA,WIRAUSAHA,3,4,4,4,3,3,3,3,4
+Responden 687,35,Perempuan,TAMAT SD,SWASTA,3,3,3,4,3,3,3,3,4
+Responden 688,37,Laki-Laki,S1,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 689,27,Perempuan,TAMAT SD,SWASTA,3,3,3,4,3,3,3,3,4
+Responden 690,40,Perempuan,TAMAT SD,IBU RUMAH TANGGA,3,3,3,4,4,4,4,3,4
+Responden 691,27,Laki-Laki,SLTA,PETANI,4,4,4,4,4,4,4,4,4
+Responden 692,26,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 693,43,Laki-Laki,SLTA,SWASTA,4,4,3,4,4,4,4,4,4
+Responden 694,40,Perempuan,TAMAT SD,WIRAUSAHA,4,4,3,4,4,4,4,4,4
+Responden 695,38,Perempuan,D3,PNS,3,3,3,4,3,3,3,3,4
+Responden 696,46,Perempuan,S1,GURU,3,4,3,4,3,4,4,3,4
+Responden 697,41,Perempuan,D3,PNS,3,3,3,4,3,3,3,3,4
+Responden 698,30,Laki-Laki,D3,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 699,50,Perempuan,TAMAT SD,IBU RUMAH TANGGA,4,4,3,4,3,3,3,4,4
+Responden 700,52,Laki-Laki,TAMAT SD,SWASTA,3,3,3,4,4,3,4,4,4
+Responden 701,23,Perempuan,SLTA,IBU RUMAH TANGGA,3,3,3,4,3,3,3,3,4
+Responden 702,31,Perempuan,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 703,35,Laki-Laki,SLTA,WIRAUSAHA,3,4,3,4,4,4,4,4,4
+Responden 704,58,Laki-Laki,TAMAT SD,NELAYAN,3,4,3,4,3,4,3,4,4
+Responden 705,22,Perempuan,SLTA,IBU RUMAH TANGGA,3,3,3,4,3,3,4,3,4
+Responden 706,37,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 707,44,Laki-Laki,SLTA,SWASTA,3,3,3,4,3,3,3,3,4
+Responden 708,44,Laki-Laki,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 709,52,Laki-Laki,SLTA,WIRAUSAHA,3,3,3,4,3,3,3,3,4
+Responden 710,26,Laki-Laki,SLTA,SWASTA,3,3,3,4,3,3,3,3,3
+Responden 711,28,Laki-Laki,SLTP,BURUH HARIAN,3,3,3,4,3,3,3,3,3
+Responden 712,35,Perempuan,S2,PNS,3,3,3,4,3,3,3,3,3
+Responden 713,45,Laki-Laki,TAMAT SD,SWASTA,3,3,4,4,3,4,3,3,4
+Responden 714,39,Laki-Laki,TAMAT SD,SWASTA,3,3,3,4,3,4,4,4,4
+Responden 715,33,Perempuan,TAMAT SD,SWASTA,3,3,3,4,3,3,3,3,4
+Responden 716,32,Perempuan,TAMAT SD,SWASTA,3,3,3,4,3,3,3,3,3
+Responden 717,32,Laki-Laki,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 718,36,Laki-Laki,S1,SWASTA,4,3,2,4,4,4,3,3,4
+Responden 719,24,Laki-Laki,SLTA,WIRAUSAHA,3,4,4,4,3,4,3,4,4
+Responden 720,24,Perempuan,S1,SWASTA,3,4,3,4,3,3,4,3,4
+Responden 721,31,Perempuan,SLTA,IBU RUMAH TANGGA,4,3,3,4,3,3,4,4,4
+Responden 722,67,Laki-Laki,TAMAT SD,PETANI,4,4,4,4,4,4,4,4,4
+Responden 723,35,Perempuan,D3,KARYAWAN HONORER,3,3,3,4,3,3,3,3,4
+Responden 724,21,Laki-Laki,SLTP,SWASTA,3,3,3,4,3,4,4,3,4
+Responden 725,36,Laki-Laki,SLTA,WIRAUSAHA,3,3,3,4,3,3,3,3,4
+Responden 726,24,Laki-Laki,S1,DOKTER,4,4,4,4,4,4,4,4,4
+Responden 727,29,Perempuan,D3,KARYAWAN HONORER,3,3,3,3,3,3,3,3,3
+Responden 728,36,Perempuan,D3,PNS,3,3,3,3,3,3,3,3,4
+Responden 729,45,Perempuan,D3,PNS,3,3,3,4,3,3,3,3,4
+Responden 730,37,Perempuan,D3,PNS,4,3,3,4,4,3,4,3,4
+Responden 731,25,Perempuan,S1,KARYAWAN HONORER,3,3,3,4,3,3,4,3,4
+Responden 732,30,Perempuan,S1,KARYAWAN HONORER,3,3,3,3,3,3,3,3,3
+Responden 733,24,Perempuan,S1,DOKTER,4,4,4,4,4,4,4,4,4
+Responden 734,25,Laki-Laki,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 735,41,Laki-Laki,TAMAT SD,WIRAUSAHA,3,3,3,4,3,3,3,3,4
+Responden 736,34,Laki-Laki,SLTA,WIRAUSAHA,3,3,3,3,3,3,3,3,3
+Responden 737,35,Perempuan,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 738,29,Laki-Laki,SLTP,SWASTA,4,3,3,4,4,3,4,3,4
+Responden 739,25,Laki-Laki,SLTA,WIRAUSAHA,3,3,3,3,3,3,3,3,3
+Responden 740,30,Laki-Laki,SLTA,WIRAUSAHA,3,4,4,4,3,4,4,3,4
+Responden 741,44,Perempuan,TAMAT SD,WIRAUSAHA,3,3,3,4,3,3,3,3,4
+Responden 742,24,Perempuan,S1,DOKTER,4,4,4,4,4,4,4,4,4
+Responden 743,26,Perempuan,S1,DOKTER,4,4,4,4,4,4,4,4,4
+Responden 744,24,Laki-Laki,S1,DOKTER,4,4,4,4,4,4,4,4,4
+Responden 745,45,Laki-Laki,SLTA,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 746,23,Laki-Laki,S1,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 747,32,Perempuan,S1,PNS,3,3,4,4,3,4,4,4,4
+Responden 748,40,Laki-Laki,SLTA,SWASTA,3,3,3,4,3,3,3,3,4
+Responden 749,28,Perempuan,D3,PNS,3,3,3,4,3,3,3,3,3
+Responden 750,44,Laki-Laki,S1,SWASTA,3,3,3,4,3,3,3,3,4
+Responden 751,38,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 752,48,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 753,59,Laki-Laki,TAMAT SD,WIRAUSAHA,3,4,3,4,3,3,4,4,3
+Responden 754,26,Laki-Laki,SLTP,SWASTA,3,3,3,3,3,3,3,3,3
+Responden 755,49,Perempuan,SLTP,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 756,42,Laki-Laki,S1,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 757,25,Laki-Laki,S1,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 758,40,Perempuan,SLTA,PNS,3,3,3,4,3,3,3,4,4
+Responden 759,43,Perempuan,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 760,26,Laki-Laki,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 761,30,Perempuan,S1,SWASTA,3,3,3,3,3,3,3,3,4
+Responden 762,34,Perempuan,D3,PNS,3,3,3,4,3,3,4,3,4
+Responden 763,32,Perempuan,SLTA,SWASTA,3,3,3,4,3,3,3,3,3
+Responden 764,43,Perempuan,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 765,33,Laki-Laki,S1,WIRAUSAHA,3,3,3,4,3,3,4,3,4
+Responden 766,38,Perempuan,D3,PNS,3,3,3,4,3,4,3,4,3
+Responden 767,26,Perempuan,D3,PNS,3,3,4,4,4,3,3,3,3
+Responden 768,31,Perempuan,D3,BIDAN,3,3,3,4,4,3,4,4,4
+Responden 769,29,Perempuan,D3,KARYAWAN HONORER,3,3,3,4,3,4,4,3,1
+Responden 770,45,Laki-Laki,S2,SWASTA,3,3,3,3,3,3,3,3,4
+Responden 771,23,Laki-Laki,SLTP,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 772,29,Perempuan,D3,KARYAWAN HONORER,3,3,3,4,3,3,3,3,4
+Responden 773,20,Perempuan,TAMAT SD,WIRAUSAHA,4,4,3,3,4,4,4,4,4
+Responden 774,53,Laki-Laki,TAMAT SD,NELAYAN,3,4,4,4,4,4,4,4,4
+Responden 775,75,Laki-Laki,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 776,28,Laki-Laki,D3,PNS,3,4,3,4,3,3,3,3,4
+Responden 777,42,Laki-Laki,SLTA,SWASTA,3,3,3,4,4,4,4,4,4
+Responden 778,23,Perempuan,SLTP,WIRAUSAHA,3,3,3,4,4,3,3,3,4
+Responden 779,44,Perempuan,TAMAT SD,PETANI,4,4,4,4,4,4,4,4,4
+Responden 780,47,Perempuan,TAMAT SD,WIRAUSAHA,3,3,4,4,4,4,3,4,4
+Responden 781,47,Laki-Laki,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 782,27,Perempuan,S1,PNS,3,3,3,4,3,3,3,3,4
+Responden 783,23,Perempuan,SLTA,WIRAUSAHA,3,3,4,4,3,4,4,3,4
+Responden 784,32,Laki-Laki,D3,PNS,3,3,3,4,3,3,4,3,4
+Responden 785,33,Laki-Laki,SLTA,SWASTA,3,3,4,4,3,4,4,3,4
+Responden 786,54,Laki-Laki,SLTA,SWASTA,4,3,4,4,3,4,4,3,4
+Responden 787,65,Laki-Laki,SLTA,SWASTA,3,3,3,4,3,3,3,3,4
+Responden 788,32,Perempuan,SLTA,SWASTA,3,4,4,4,3,4,3,3,4
+Responden 789,54,Laki-Laki,SLTA,SWASTA,3,4,3,4,3,3,3,3,4
+Responden 790,36,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 791,32,Laki-Laki,SLTA,SWASTA,3,3,3,4,3,4,4,3,4
+Responden 792,43,Laki-Laki,SLTA,SWASTA,3,3,3,4,3,3,3,3,4
+Responden 793,60,Laki-Laki,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 794,52,Laki-Laki,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 795,39,Laki-Laki,TAMAT SD,PETANI,3,3,3,4,3,3,3,3,4
+Responden 796,27,Perempuan,D3,KARYAWAN HONORER,3,3,3,4,3,3,3,3,3
+Responden 797,41,Perempuan,SLTP,WIRAUSAHA,3,3,3,4,4,3,3,3,3
+Responden 798,27,Perempuan,S1,MENGURUS RUMAH TANGGA,3,3,3,4,3,3,3,3,3
+Responden 799,34,Laki-Laki,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 800,31,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 801,54,Laki-Laki,TAMAT SD,WIRAUSAHA,3,3,3,4,3,3,3,3,3
+Responden 802,29,Perempuan,S1,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 803,52,Perempuan,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 804,36,Laki-Laki,SLTA,SWASTA,4,3,3,4,3,4,4,4,4
+Responden 805,43,Perempuan,TAMAT SD,WIRAUSAHA,3,3,3,4,3,3,3,3,4
+Responden 806,45,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 807,43,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 808,23,Laki-Laki,S1,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 809,55,Laki-Laki,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 810,37,Laki-Laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 811,30,Laki-Laki,TAMAT SD,WIRAUSAHA,3,4,4,4,3,4,4,4,3
+Responden 812,31,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,3,2,2,3,4
+Responden 813,31,Perempuan,S1,PNS,4,4,4,4,4,4,4,4,4
+Responden 814,47,Laki-Laki,S1,SWASTA,3,3,3,4,3,3,3,3,4
+Responden 815,41,Laki-Laki,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 816,34,Laki-Laki,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 817,38,Perempuan,D3,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 818,34,Laki-Laki,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 819,51,Perempuan,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 820,43,Laki-Laki,SLTA,SWASTA,4,4,4,4,4,4,4,4,3
+Responden 821,45,Perempuan,SLTA,SWASTA,3,3,3,4,3,3,4,4,4
+Responden 822,41,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 823,36,Perempuan,SLTP,WIRAUSAHA,3,3,3,4,3,3,3,3,3
+Responden 824,41,Laki-Laki,SLTA,WIRAUSAHA,3,3,3,4,3,4,4,4,4
+Responden 825,36,Laki-Laki,S1,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 826,41,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,3,3,3,4,4
+Responden 827,34,Laki-Laki,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 828,20,Perempuan,SLTA,MAHASISWA,3,4,3,4,3,3,4,4,3
+Responden 829,30,Perempuan,S1,PNS,3,3,3,3,3,3,3,3,3
+Responden 830,60,Laki-laki,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 831,27,Perempuan,S1,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 832,38,Perempuan,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 833,33,Laki-laki,S1,SWASTA,3,3,3,4,3,3,3,4,4
+Responden 834,36,Laki-laki,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 835,39,Laki-laki,SLTP,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 836,23,Laki-laki,SLTA,PETANI,3,3,3,3,3,3,3,3,4
+Responden 837,-,Perempuan,SLTA,SWASTA,3,3,3,4,3,3,4,3,4
+Responden 838,42,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,3,3,3,3,3
+Responden 839,-,Perempuan,S1,DOKTER,4,4,4,4,4,4,4,4,4
+Responden 840,-,Perempuan,S1,PERAWAT,3,3,3,4,3,3,4,3,4
+Responden 841,39,Perempuan,SLTA,KARYAWAN HONORER,3,3,3,4,3,4,3,4,3
+Responden 842,21,Perempuan,SLTA,WIRAUSAHA,3,3,4,4,4,3,3,3,3
+Responden 843,36,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,4,3,4,4,4
+Responden 844,29,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,3,4,4,3,1
+Responden 845,36,Perempuan,SLTA,WIRAUSAHA,3,3,3,3,3,3,3,3,4
+Responden 846,35,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 847,-,Laki-laki,S1,SWASTA,3,3,3,4,3,3,3,3,4
+Responden 848,36,Perempuan,D3,PNS,4,4,3,3,4,4,4,4,4
+Responden 849,46,Perempuan,TAMAT SD,WIRAUSAHA,3,4,4,4,4,4,4,4,4
+Responden 850,29,Laki-laki,S1,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 851,27,Laki-laki,D3,WIRAUSAHA,3,4,3,4,3,3,3,3,4
+Responden 852,21,Perempuan,SLTA,KARYAWAN HONORER,3,3,3,4,4,4,4,4,4
+Responden 853,23,Perempuan,SLTA,KARYAWAN HONORER,3,3,3,4,4,3,3,3,4
+Responden 854,20,Perempuan,SLTA,PETANI,4,4,4,4,4,4,4,4,4
+Responden 855,21,Laki-laki,SLTA,PETANI,3,3,4,4,4,4,3,4,4
+Responden 856,32,Laki-laki,TAMAT SD,PETANI,4,4,4,4,4,4,4,4,4
+Responden 857,30,Laki-laki,S1,WIRAUSAHA,3,3,3,4,3,3,3,3,4
+Responden 858,27,Laki-laki,SLTA,PETANI,3,3,4,4,3,4,4,3,4
+Responden 859,26,Laki-laki,SLTA,PETANI,3,3,3,4,3,3,4,3,4
+Responden 860,50,Laki-laki,SLTP,WIRAUSAHA,3,3,4,4,3,4,4,3,4
+Responden 861,54,Laki-laki,SLTP,SWASTA,4,3,4,4,3,4,4,3,4
+Responden 862,41,Perempuan,SLTP,SWASTA,3,3,3,4,3,3,3,3,4
+Responden 863,38,Perempuan,TAMAT SD,SWASTA,3,4,4,4,3,4,3,3,4
+Responden 864,28,Laki-laki,SLTP,SWASTA,3,4,3,4,3,3,3,3,4
+Responden 865,27,Laki-laki,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 866,36,Laki-laki,TAMAT SD,WIRAUSAHA,3,3,3,4,3,4,4,3,4
+Responden 867,45,Laki-laki,SLTA,WIRAUSAHA,3,3,3,4,3,3,3,3,4
+Responden 868,39,Laki-laki,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 869,37,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 870,52,Perempuan,TAMAT SD,SWASTA,3,3,3,4,3,3,3,3,4
+Responden 871,44,Laki-laki,D3,SWASTA,3,3,3,4,3,3,3,3,3
+Responden 872,46,Perempuan,SLTA,SWASTA,3,3,3,4,4,3,3,3,3
+Responden 873,40,Perempuan,TAMAT SD,SWASTA,3,3,3,4,3,3,3,3,3
+Responden 874,26,Perempuan,D3,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 875,28,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 876,35,Laki-laki,S2,PNS,3,3,3,4,3,3,3,3,3
+Responden 877,66,Laki-laki,TAMAT SD,PETANI,4,4,4,4,4,4,4,4,4
+Responden 878,50,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 879,23,Perempuan,SLTA,SWASTA,4,3,3,4,3,4,4,4,4
+Responden 880,40,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,3,3,3,3,4
+Responden 881,29,Laki-laki,S1,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 882,51,Laki-laki,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 883,43,Perempuan,SLTP,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 884,30,Perempuan,D3,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 885,36,Perempuan,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 886,36,Perempuan,TAMAT SD,SWASTA,3,4,4,4,3,4,4,4,3
+Responden 887,-,Laki-laki,SLTA,SWASTA,3,3,3,4,3,2,2,3,4
+Responden 888,38,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 889,48,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,3,3,3,3,4
+Responden 890,-,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 891,36,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 892,70,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 893,-,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 894,42,Perempuan,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 895,-,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,3
+Responden 896,29,Perempuan,TAMAT SD,WIRAUSAHA,3,3,3,4,3,3,4,4,4
+Responden 897,-,Laki-laki,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 898,37,Laki-laki,SLTA,KARYAWAN HONORER,3,3,3,4,3,3,3,3,3
+Responden 899,-,Perempuan,SLTA,KARYAWAN HONORER,3,3,3,4,3,4,4,4,4
+Responden 900,27,Perempuan,S1,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 901,-,Laki-laki,TAMAT SD,SWASTA,3,3,3,4,3,3,3,4,4
+Responden 902,-,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 903,25,Perempuan,SLTA,WIRAUSAHA,3,3,3,4,3,3,3,3,4
+Responden 904,-,Perempuan,TAMAT SD,WIRAUSAHA,3,3,3,4,3,3,3,3,3
+Responden 905,-,Laki-laki,SLTA,SWASTA,3,3,3,4,4,3,3,3,3
+Responden 906,44,Perempuan,TAMAT SD,SWASTA,3,3,3,4,3,3,3,3,3
+Responden 907,38,Perempuan,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 908,43,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 909,-,Perempuan,TAMAT SD,SWASTA,3,3,3,4,3,3,3,3,3
+Responden 910,36,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 911,-,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 912,39,Perempuan,SLTA,WIRAUSAHA,4,3,3,4,3,4,4,4,4
+Responden 913,-,Perempuan,TAMAT SD,SWASTA,3,3,3,4,3,3,3,3,4
+Responden 914,-,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 915,31,Perempuan,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 916,-,Laki-laki,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 917,-,Laki-laki,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 918,34,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 919,-,Perempuan,TAMAT SD,WIRAUSAHA,3,4,4,4,3,4,4,4,3
+Responden 920,-,Perempuan,SLTP,SWASTA,3,3,3,4,3,2,2,3,4
+Responden 921,31,Perempuan,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 922,44,Perempuan,SLTA,SWASTA,3,3,3,4,3,3,3,3,4
+Responden 923,52,Perempuan,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 924,-,Laki-laki,SLTP,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 925,-,Perempuan,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 926,-,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 927,-,Perempuan,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 928,35,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,3
+Responden 929,30,Laki-laki,S1,SWASTA,3,3,3,4,3,3,4,4,4
+Responden 930,-,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 931,-,Perempuan,TAMAT SD,WIRAUSAHA,3,3,3,4,3,3,3,3,3
+Responden 932,-,Perempuan,TAMAT SD,WIRAUSAHA,3,3,3,4,3,4,4,4,4
+Responden 933,-,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 934,27,Perempuan,SLTP,SWASTA,3,3,3,4,3,3,3,4,4
+Responden 935,53,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 936,-,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 937,-,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 938,-,Perempuan,TAMAT SD,SWASTA,3,3,3,3,3,3,3,3,4
+Responden 939,-,Laki-laki,SLTA,KARYAWAN HONORER,3,3,3,4,3,3,4,3,4
+Responden 940,-,Perempuan,TAMAT SD,SWASTA,3,3,3,4,3,3,3,3,3
+Responden 941,-,Laki-laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 942,45,Laki-laki,SLTA,WIRAUSAHA,3,3,3,4,3,3,4,3,4
+Responden 943,46,Perempuan,TAMAT SD,SWASTA,3,3,3,4,3,4,3,4,3
+Responden 944,34,Perempuan,S1,SWASTA,3,3,4,4,4,3,3,3,3
+Responden 945,-,Perempuan,TAMAT SD,WIRAUSAHA,3,3,3,4,4,3,4,4,4
+Responden 946,27,Perempuan,TAMAT SD,SWASTA,3,3,3,4,3,4,4,3,1
+Responden 947,-,Perempuan,SLTP,SWASTA,3,3,3,3,3,3,3,3,4
+Responden 948,31,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 949,-,Perempuan,TAMAT SD,SWASTA,3,3,3,4,3,3,3,3,4
+Responden 950,-,Laki-laki,SLTA,SWASTA,4,4,3,3,4,4,4,4,4
+Responden 951,51,Laki-laki,TAMAT SD,SWASTA,3,4,4,4,4,4,4,4,4
+Responden 952,54,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 953,21,Perempuan,SLTA,SWASTA,3,4,3,4,3,3,3,3,4
+Responden 954,40,Perempuan,TAMAT SD,WIRAUSAHA,3,3,3,4,4,4,4,4,4
+Responden 955,-,Perempuan,TAMAT SD,SWASTA,3,3,3,4,4,3,3,3,4
+Responden 956,34,Perempuan,S1,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 957,32,Perempuan,SLTA,KARYAWAN HONORER,3,3,4,4,4,4,3,4,4
+Responden 958,-,Laki-laki,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 959,31,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,3
+Responden 960,34,Perempuan,TAMAT SD,WIRAUSAHA,3,3,3,3,3,4,4,4,4
+Responden 961,-,Laki-laki,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,3,3,4
+Responden 962,30,Perempuan,SLTA,KARYAWAN HONORER,3,3,3,3,3,4,4,4,4
+Responden 963,-,Laki-laki,TAMAT SD,SWASTA,3,4,3,4,3,4,3,3,4
+Responden 964,52,Laki-laki,TAMAT SD,SWASTA,4,4,4,4,4,4,3,4,4
+Responden 965,37,Laki-laki,SLTA,SWASTA,3,3,3,3,3,4,4,4,4
+Responden 966,-,Perempuan,SLTA,KARYAWAN HONORER,4,4,4,4,4,4,3,3,4
+Responden 967,25,Laki-laki,SLTA,SWASTA,4,3,4,4,4,4,4,4,4
+Responden 968,27,Perempuan,S1,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 969,24,Laki-laki,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 970,21,Perempuan,SLTA,MENGURUS RUMAH TANGGA,4,4,4,4,4,4,4,4,4
+Responden 971,52,Laki-laki,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 972,43,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,3,4,4,4
+Responden 973,44,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 974,22,Perempuan,SLTA,SWASTA,3,3,3,4,4,4,4,4,3
+Responden 975,37,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,3,4,4
+Responden 976,-,Perempuan,SLTP,WIRAUSAHA,3,3,3,3,3,4,4,4,4
+Responden 977,24,Laki-laki,SLTA,PERANGKAT DESA,4,4,4,4,4,4,3,3,4
+Responden 978,31,Perempuan,S1,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 979,24,Perempuan,SLTA,SWASTA,4,4,4,4,4,3,4,4,4
+Responden 980,41,Perempuan,S1,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 981,38,Perempuan,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 982,28,Perempuan,S1,KARYAWAN HONORER,4,4,3,4,4,4,4,4,4
+Responden 983,28,Laki-laki,TAMAT SD,PETANI,4,4,4,4,4,4,3,4,4
+Responden 984,32,Laki-laki,SLTP,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 985,32,Laki-laki,TAMAT SD,PETANI,4,4,4,4,4,4,4,4,4
+Responden 986,48,Laki-laki,TAMAT SD,PETANI,4,4,4,4,4,4,4,4,4
+Responden 987,30,Perempuan,SLTA,WIRAUSAHA,3,3,3,3,3,4,4,4,4
+Responden 988,52,Perempuan,SLTP,WIRAUSAHA,4,4,4,4,4,4,3,3,4
+Responden 989,-,Laki-laki,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 990,23,Perempuan,S1,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 991,-,Perempuan,SLTA,SWASTA,4,4,4,4,4,4,4,4,3
+Responden 992,44,Laki-laki,TAMAT SD,PETANI,4,4,4,4,4,4,4,4,4
+Responden 993,-,Perempuan,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 994,-,Perempuan,SLTA,SWASTA,3,3,4,4,4,4,4,4,4
+Responden 995,46,Perempuan,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 996,57,Laki-laki,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 997,42,Laki-laki,S2,PNS,4,4,4,4,4,4,4,4,4
+Responden 998,22,Perempuan,D3,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 999,24,Perempuan,S1,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 1000,31,Laki-laki,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 1001,28,Laki-laki,SLTP,WIRAUSAHA,3,3,3,3,3,4,4,4,4
+Responden 1002,28,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,3,3,4
+Responden 1003,53,Perempuan,SLTP,WIRAUSAHA,2,3,3,4,3,4,4,4,4
+Responden 1004,19,Perempuan,SLTA,WIRAUSAHA,3,4,4,4,4,4,3,4,4
+Responden 1005,28,Perempuan,S1,PNS,4,4,4,4,4,4,4,4,4
+Responden 1006,31,Laki-laki,S1,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 1007,27,Perempuan,S1,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 1008,25,Perempuan,S1,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 1009,30,Laki-laki,S1,PNS,4,4,4,4,4,4,4,4,4
+Responden 1010,40,Perempuan,S1,PNS,4,4,4,4,4,3,4,4,4
+Responden 1011,34,Perempuan,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 1012,44,Perempuan,TAMAT SD,SWASTA,3,3,3,3,3,4,4,4,4
+Responden 1013,46,Laki-laki,SLTA,WIRAUSAHA,3,3,3,3,3,4,3,3,4
+Responden 1014,-,Laki-laki,SLTA,SWASTA,4,3,3,4,4,4,3,3,4
+Responden 1015,47,Laki-laki,TAMAT SD,SWASTA,4,4,4,4,4,3,3,4,4
+Responden 1016,52,Laki-laki,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1017,26,Laki-laki,D3,KARYAWAN HONORER,3,3,3,4,3,4,4,4,4
+Responden 1018,35,Perempuan,D3,PNS,4,4,4,4,4,4,3,4,4
+Responden 1019,-,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1020,30,Laki-laki,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1021,37,Perempuan,S2,PNS,4,4,4,4,4,4,4,4,4
+Responden 1022,-,Perempuan,SLTA,MAHASISWA,4,4,3,4,4,4,4,4,4
+Responden 1023,-,Laki-laki,TAMAT SD,PETANI,4,4,4,4,4,4,3,4,4
+Responden 1024,22,Perempuan,SLTA,MAHASISWA,4,4,4,4,4,4,4,4,4
+Responden 1025,22,Perempuan,SLTA,MAHASISWA,4,4,4,4,4,4,4,4,4
+Responden 1026,22,Perempuan,SLTA,MAHASISWA,4,4,4,4,4,4,4,4,4
+Responden 1027,21,Laki-laki,SLTA,MAHASISWA,3,3,3,3,3,4,4,4,4
+Responden 1028,23,Laki-laki,SLTA,MAHASISWA,4,4,4,4,4,4,3,3,4
+Responden 1029,20,Laki-laki,SLTA,MAHASISWA,4,4,4,4,4,4,4,4,4
+Responden 1030,25,Laki-laki,S1,PNS,4,4,4,4,4,4,4,4,4
+Responden 1031,23,Perempuan,S1,KARYAWAN HONORER,4,4,4,4,4,4,4,4,3
+Responden 1032,19,Perempuan,SLTA,MAHASISWA,4,4,4,4,4,4,4,4,4
+Responden 1033,27,Perempuan,S1,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 1034,39,Perempuan,D3,PNS,3,3,4,4,4,4,4,4,4
+Responden 1035,33,Perempuan,D3,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1036,-,Perempuan,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1037,-,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1038,28,Perempuan,S1,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 1039,27,Perempuan,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 1040,29,Perempuan,D3,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 1041,34,Laki-laki,D3,SWASTA,3,3,3,3,3,4,4,4,4
+Responden 1042,27,Perempuan,D3,SWASTA,4,4,4,4,4,4,3,3,4
+Responden 1043,-,Laki-laki,SLTA,WIRAUSAHA,2,3,3,4,3,4,4,4,4
+Responden 1044,28,Perempuan,SLTP,SWASTA,3,4,4,4,4,4,3,4,4
+Responden 1045,52,Laki-laki,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1046,28,Perempuan,S1,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 1047,48,Perempuan,TAMAT SD,PETANI,4,4,4,4,4,4,4,4,4
+Responden 1048,19,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1049,41,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1050,38,Perempuan,TAMAT SD,PETANI,4,4,4,4,4,4,4,4,4
+Responden 1051,30,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1052,62,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1053,30,Perempuan,SLTP,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1054,36,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1055,43,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1056,-,Laki-laki,D3,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1057,44,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1058,29,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1059,38,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1060,19,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1061,27,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1062,29,Laki-laki,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1063,29,Perempuan,D3,PNS,3,3,3,3,3,4,4,4,4
+Responden 1064,26,Laki-laki,S1,SWASTA,4,4,4,4,4,4,3,3,4
+Responden 1065,42,Laki-laki,TAMAT SD,SWASTA,2,3,3,4,3,4,4,4,4
+Responden 1066,-,Laki-laki,SLTA,SWASTA,3,4,4,4,4,4,3,4,4
+Responden 1067,29,Laki-laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1068,22,Laki-laki,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1069,45,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1070,-,Perempuan,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1071,30,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1072,21,Perempuan,SLTA,SWASTA,4,4,4,4,4,3,4,4,4
+Responden 1073,26,Laki-laki,S1,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1074,28,Laki-laki,D3,KARYAWAN HONORER,3,3,3,3,3,4,4,4,4
+Responden 1075,39,Laki-laki,SLTP,TNI,3,3,3,3,3,4,3,3,4
+Responden 1076,43,Perempuan,D3,PNS,4,3,3,4,4,4,3,3,4
+Responden 1077,-,Laki-laki,SLTA,WIRAUSAHA,4,3,4,3,2,4,4,4,4
+Responden 1078,22,Perempuan,SLTA,WIRAUSAHA,3,3,3,3,4,4,4,4,4
+Responden 1079,35,Laki-laki,SLTA,SWASTA,3,3,3,3,3,3,3,3,4
+Responden 1080,43,Perempuan,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1081,38,Perempuan,SLTP,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1082,-,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1083,24,Laki-laki,SLTA,WIRAUSAHA,3,3,3,3,2,3,3,3,4
+Responden 1084,35,Laki-laki,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 1085,49,Perempuan,SLTA,GURU,3,3,3,3,3,3,3,3,4
+Responden 1086,-,Perempuan,D3,KARYAWAN HONORER,3,3,3,3,3,3,3,3,4
+Responden 1087,35,Laki-laki,D3,PNS,4,3,3,3,3,3,3,3,4
+Responden 1088,43,Laki-laki,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1089,34,Laki-laki,SLTA,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 1090,43,Perempuan,TAMAT SD,WIRAUSAHA,4,3,4,3,2,4,4,4,4
+Responden 1091,26,Perempuan,SLTP,SWASTA,3,3,3,3,4,4,4,4,4
+Responden 1092,52,Laki-laki,SLTA,SWASTA,3,3,3,3,3,3,3,3,4
+Responden 1093,43,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1094,40,Perempuan,SLTP,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1095,34,Laki-laki,D3,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1096,23,Perempuan,D3,SWASTA,3,3,3,3,2,3,3,3,4
+Responden 1097,31,Perempuan,S1,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1098,33,Laki-laki,SLTA,SWASTA,3,3,3,3,3,3,3,3,4
+Responden 1099,53,Laki-laki,S1,WIRAUSAHA,3,3,3,3,3,3,3,3,4
+Responden 1100,60,Laki-laki,TAMAT SD,WIRAUSAHA,4,3,3,3,3,3,3,3,4
+Responden 1101,-,Perempuan,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 1102,-,Perempuan,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 1103,33,Laki-laki,S1,SWASTA,4,3,4,3,2,4,4,4,4
+Responden 1104,23,Laki-laki,SLTA,WIRAUSAHA,3,3,3,3,4,4,4,4,4
+Responden 1105,24,Perempuan,S1,WIRAUSAHA,3,3,3,3,3,3,3,3,4
+Responden 1106,-,Laki-laki,S1,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1107,34,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1108,50,Perempuan,S1,PNS,4,4,4,4,4,4,4,4,4
+Responden 1109,-,Perempuan,D3,KARYAWAN HONORER,3,3,3,3,2,3,3,3,4
+Responden 1110,31,Laki-laki,D3,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1111,31,Perempuan,D3,PNS,3,3,3,3,3,3,3,3,4
+Responden 1112,28,Perempuan,D3,SWASTA,3,3,3,3,3,3,3,3,4
+Responden 1113,34,Laki-laki,S1,SWASTA,4,3,3,3,3,3,3,3,4
+Responden 1114,-,Perempuan,D3,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1115,32,Laki-laki,S1,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 1116,22,Perempuan,D3,SWASTA,4,3,4,3,2,4,4,4,4
+Responden 1117,-,Laki-laki,D3,PNS,3,3,3,3,4,4,4,4,4
+Responden 1118,-,Laki-laki,SLTA,SWASTA,3,3,3,3,3,3,3,3,4
+Responden 1119,-,Perempuan,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 1120,21,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1121,30,Perempuan,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 1122,-,Laki-laki,D3,PNS,3,3,3,3,2,3,3,3,4
+Responden 1123,-,Laki-laki,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 1124,-,Perempuan,S1,PNS,3,3,3,3,3,3,3,3,4
+Responden 1125,-,Perempuan,D3,SWASTA,3,3,3,3,3,3,3,3,4
+Responden 1126,42,Laki-laki,SLTA,SWASTA,4,3,3,3,3,3,3,3,4
+Responden 1127,-,Perempuan,D3,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1128,46,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1129,36,Perempuan,S1,SWASTA,4,3,4,3,2,4,4,4,4
+Responden 1130,29,Perempuan,D3,SWASTA,3,3,3,3,4,4,4,4,4
+Responden 1131,32,Perempuan,D3,SWASTA,3,3,3,3,3,3,3,3,4
+Responden 1132,54,Laki-laki,TAMAT SD,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 1133,-,Perempuan,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 1134,21,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1135,28,Perempuan,D3,SWASTA,3,3,3,3,2,3,3,3,4
+Responden 1136,40,Laki-laki,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1137,27,Perempuan,S1,KARYAWAN HONORER,3,3,3,3,3,3,3,3,4
+Responden 1138,-,Perempuan,TAMAT SD,SWASTA,3,3,3,3,3,3,3,3,4
+Responden 1139,23,Perempuan,SLTA,SWASTA,4,3,3,3,3,3,3,3,4
+Responden 1140,-,Laki-laki,S2,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1141,-,Laki-laki,SLTA,MAHASISWA,4,4,4,4,4,4,4,4,4
+Responden 1142,44,Laki-laki,SLTA,WIRAUSAHA,4,3,4,3,2,4,4,4,4
+Responden 1143,-,Perempuan,TAMAT SD,SWASTA,3,3,3,3,4,4,4,4,4
+Responden 1144,43,Perempuan,SLTA,WIRAUSAHA,3,3,3,3,3,3,3,3,4
+Responden 1145,54,Laki-laki,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1146,-,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1147,-,Laki-laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1148,24,Perempuan,S1,KARYAWAN HONORER,3,3,3,3,2,3,3,3,4
+Responden 1149,45,Perempuan,S1,PNS,4,4,4,4,4,4,4,4,4
+Responden 1150,30,Laki-laki,SLTA,KARYAWAN HONORER,4,3,4,3,2,4,4,4,4
+Responden 1151,25,Perempuan,S1,SWASTA,3,3,3,3,4,4,4,4,4
+Responden 1152,24,Laki-laki,S1,MAHASISWA,3,3,3,3,3,3,3,3,4
+Responden 1153,-,Perempuan,SLTA,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 1154,18,Perempuan,SLTA,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 1155,31,Perempuan,S1,DOKTER,4,4,4,4,4,3,3,3,3
+Responden 1156,48,Laki-laki,S1,SWASTA,4,4,4,4,4,3,3,3,3
+Responden 1157,60,Perempuan,TAMAD SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1158,-,Laki-laki,TAMAD SD,TNI,3,2,3,1,1,4,4,4,4
+Responden 1159,-,Perempuan,TAMAD SD,WIRAUSAHA,3,3,3,3,3,4,4,4,4
+Responden 1160,-,Perempuan,SLTA,IBU RUMAH TANGGA,3,3,4,4,3,3,3,3,4
+Responden 1161,33,Perempuan,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 1162,26,Perempuan,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 1163,26,Perempuan,TAMAD SD,SWASTA,4,4,4,4,4,3,3,3,4
+Responden 1164,52,Perempuan,TAMAD SD,WIRAUSAHA,4,4,3,3,3,3,3,3,4
+Responden 1165,-,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,3,3,3,3
+Responden 1166,49,Perempuan,SLTA,WIRAUSAHA,2,2,2,2,2,4,4,4,4
+Responden 1167,40,Perempuan,TAMAD SD,SWASTA,3,3,3,3,3,3,3,3,4
+Responden 1168,52,Laki-laki,TAMAD SD,SWASTA,4,3,4,4,3,3,3,3,3
+Responden 1169,28,Laki-laki,S1,GURU,4,4,4,4,4,4,4,4,3
+Responden 1170,24,Perempuan,S1,KARYAWAN HONORER,4,4,4,4,4,3,3,3,4
+Responden 1171,33,Perempuan,D3,KARYAWAN HONORER,3,3,3,3,3,3,3,3,1
+Responden 1172,29,Laki-laki,S1,SWASTA,4,4,4,4,4,3,3,3,4
+Responden 1173,-,Perempuan,SLTA,WIRAUSAHA,1,4,4,4,4,4,4,4,4
+Responden 1174,-,Perempuan,S1,SWASTA,3,3,3,3,3,3,3,3,4
+Responden 1175,33,Laki-laki,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1176,38,Laki-laki,S1,KARYAWAN HONORER,3,3,4,3,3,3,4,3,4
+Responden 1177,54,Perempuan,TAMAD SD,SWASTA,3,3,3,3,3,4,4,4,4
+Responden 1178,38,Laki-laki,TAMAD SD,SWASTA,3,3,4,3,3,3,3,3,4
+Responden 1179,39,Laki-laki,TAMAD SD,NELAYAN,3,4,4,4,4,4,4,4,4
+Responden 1180,32,Perempuan,SLTP,WIRAUSAHA,3,3,3,3,3,3,3,3,4
+Responden 1181,23,Perempuan,SLTA,WIRAUSAHA,3,3,3,3,3,4,4,4,4
+Responden 1182,30,Perempuan,D3,IBU RUMAH TANGGA,4,4,4,4,4,4,4,3,4
+Responden 1183,44,Laki-laki,SLTA,WIRAUSAHA,3,3,4,3,3,4,4,4,4
+Responden 1184,34,Laki-laki,SLTA,PETANI,4,4,4,4,4,3,3,3,4
+Responden 1185,-,Laki-laki,SLTA,SWASTA,3,3,4,3,3,4,3,4,4
+Responden 1186,34,Laki-laki,SLTA,SWASTA,4,4,4,4,4,3,3,3,4
+Responden 1187,29,Laki-laki,D3,KARYAWAN HONORER,4,4,4,4,4,3,3,4,4
+Responden 1188,32,Perempuan,S1,PNS,4,4,4,4,4,4,3,3,4
+Responden 1189,41,Perempuan,S1,PNS,4,4,4,4,4,3,3,3,4
+Responden 1190,38,Perempuan,TAMAD SD,SWASTA,4,4,4,4,4,3,4,4,4
+Responden 1191,22,Laki-laki,SLTP,SWASTA,2,2,3,3,3,4,4,3,4
+Responden 1192,47,Laki-laki,TAMAD SD,NELAYAN,2,2,3,3,3,4,4,4,4
+Responden 1193,49,Laki-laki,SLTA,SWASTA,4,3,3,4,3,3,3,3,4
+Responden 1194,23,Laki-laki,SLTA,WIRAUSAHA,4,4,4,4,4,3,3,3,4
+Responden 1195,34,Perempuan,SLTP,SWASTA,3,3,3,3,3,4,4,4,4
+Responden 1196,41,Perempuan,SLTA,PNS,4,4,4,4,4,4,4,4,4
+Responden 1197,41,Laki-laki,SLTP,SWASTA,3,3,4,4,4,4,4,4,4
+Responden 1198,46,Perempuan,SLTA,SWASTA,4,4,4,4,4,3,3,3,3
+Responden 1199,-,Perempuan,D3,PNS,3,3,3,3,3,4,4,4,3
+Responden 1200,36,Laki-laki,SLTA,WIRAUSAHA,4,4,4,4,4,3,3,3,3
+Responden 1201,45,Laki-laki,TAMAD SD,PETANI,4,4,4,4,4,3,3,3,4
+Responden 1202,40,Laki-laki,S1,SWASTA,4,3,3,3,3,3,3,3,4
+Responden 1203,41,Perempuan,S1,PNS,4,4,4,4,4,3,3,3,3
+Responden 1204,46,Laki-laki,SLTA,PETANI,3,3,3,3,3,4,4,4,4
+Responden 1205,34,Perempuan,TAMAD SD,SWASTA,3,3,3,3,3,4,4,4,4
+Responden 1206,-,Laki-laki,SLTA,BURUH HARIAN LEPAS,3,3,3,3,3,3,3,3,4
+Responden 1207,54,Laki-laki,SLTP,WIRAUSAHA,4,4,4,4,4,3,3,3,4
+Responden 1208,-,Perempuan,SLTP,WIRAUSAHA,3,3,3,4,3,3,3,3,4
+Responden 1209,24,Laki-laki,SLTA,SWASTA,3,3,3,3,3,4,4,4,4
+Responden 1210,29,Laki-laki,S1,KARYAWAN HONORER,3,3,4,4,3,3,3,3,4
+Responden 1211,43,Laki-laki,SLTP,PETANI,3,4,3,4,3,4,4,4,4
+Responden 1212,56,Laki-laki,S2,PNS,4,4,4,4,4,3,4,3,4
+Responden 1213,-,Perempuan,TAMAD SD,IBU RUMAH TANGGA,4,4,4,4,4,4,4,4,3
+Responden 1214,28,Perempuan,D3,KARYAWAN HONORER,4,4,4,4,4,3,3,3,4
+Responden 1215,37,Perempuan,TAMAD SD,SWASTA,3,3,4,3,3,4,4,4,3
+Responden 1216,31,Perempuan,S1,KARYAWAN HONORER,4,4,4,4,4,3,3,3,4
+Responden 1217,40,Laki-laki,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1218,25,Perempuan,S1,KARYAWAN HONORER,4,4,4,4,4,4,4,3,4
+Responden 1219,-,Laki-laki,SLTA,SWASTA,4,3,3,4,3,3,3,4,3
+Responden 1220,28,Laki-laki,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1221,52,Laki-laki,TAMAD SD,PETANI,3,4,3,4,3,4,3,4,3
+Responden 1222,33,Laki-laki,SLTA,SWASTA,3,4,3,3,3,4,3,3,3
+Responden 1223,40,Laki-laki,TAMAD SD,WIRAUSAHA,3,3,4,3,4,3,4,3,4
+Responden 1224,33,Perempuan,S1,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 1225,28,Perempuan,S1,IBU RUMAH TANGGA,4,3,4,4,4,3,4,4,4
+Responden 1226,23,Laki-laki,TAMAD SD,WIRAUSAHA,3,3,3,4,4,3,3,4,4
+Responden 1227,38,Perempuan,SLTA,KARYAWAN HONORER,3,3,3,3,3,3,3,3,3
+Responden 1228,22,Laki-laki,SLTA,SWASTA,3,4,3,3,3,4,3,3,3
+Responden 1229,-,Perempuan,SLTA,SWASTA,3,3,4,3,4,3,4,3,4
+Responden 1230,54,Laki-laki,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1231,52,Laki-laki,TAMAD SD,PETANI,4,4,4,4,4,4,4,4,4
+Responden 1232,36,Laki-laki,TAMAD SD,WIRAUSAHA,3,3,4,3,4,3,4,3,4
+Responden 1233,27,Laki-laki,D3,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1234,49,Perempuan,SLTP,SWASTA,3,3,4,3,3,4,4,4,4
+Responden 1235,36,Perempuan,SLTA,SWASTA,4,4,4,4,4,3,3,3,4
+Responden 1236,46,Perempuan,S1,SWASTA,3,3,3,3,4,4,3,4,4
+Responden 1237,32,Perempuan,S1,KARYAWAN HONORER,4,4,4,4,4,3,3,3,4
+Responden 1238,51,Perempuan,TAMAD SD,PETANI,4,4,4,4,4,3,3,4,3
+Responden 1239,21,Laki-laki,S1,MAHASISWA,3,4,4,4,3,4,3,3,4
+Responden 1240,-,Laki-laki,TAMAD SD,SWASTA,3,3,3,4,3,3,3,3,4
+Responden 1241,-,Laki-laki,D3,WIRAUSAHA,3,3,3,3,3,3,4,4,3
+Responden 1242,52,Laki-laki,TAMAD SD,WIRAUSAHA,3,4,4,4,4,4,4,3,4
+Responden 1243,63,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1244,32,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1245,60,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1246,36,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1247,35,Laki-laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1248,50,Laki-laki,SLTA,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 1249,-,Laki-laki,S1,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1250,39,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1251,25,Laki-laki,S1,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1252,29,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1253,-,Perempuan,SLTA,SWASTA,4,4,4,3,4,4,4,4,4
+Responden 1254,30,Laki-laki,D3,PERAWAT,4,4,4,4,4,4,4,4,4
+Responden 1255,44,Laki-laki,S1,PNS,4,4,4,4,4,4,4,4,4
+Responden 1256,-,Laki-laki,S1,PERAWAT,3,4,4,4,4,4,4,4,4
+Responden 1257,-,Perempuan,D3,PERAWAT,4,4,4,4,4,4,4,4,4
+Responden 1258,-,Perempuan,D3,PERAWAT,4,4,4,4,4,4,4,4,4
+Responden 1259,-,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1260,-,Perempuan,D3,BIDAN,4,4,4,4,4,4,4,4,4
+Responden 1261,36,Laki-laki,SLTA,SWASTA,4,4,3,3,4,3,4,3,4
+Responden 1262,30,Perempuan,SLTP,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1263,56,Laki-laki,SLTA,WIRAUSAHA,4,4,4,3,4,3,4,3,4
+Responden 1264,26,Laki-laki,S1,SWASTA,4,4,4,4,4,4,4,3,4
+Responden 1265,-,Laki-laki,SLTP,WIRAUSAHA,3,4,4,4,4,4,4,4,4
+Responden 1266,-,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1267,-,Perempuan,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 1268,-,Perempuan,D3,KARYAWAN HONORER,4,3,4,4,4,4,4,4,4
+Responden 1269,34,Perempuan,S1,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 1270,25,Laki-laki,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1271,32,Laki-laki,SLTP,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1272,21,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1273,31,Laki-laki,S1,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1274,-,Laki-laki,S1,WIRAUSAHA,3,4,4,4,4,4,4,4,4
+Responden 1275,57,Laki-laki,TAMAT SD,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 1276,-,Perempuan,SLTA,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 1277,48,Perempuan,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 1278,27,Perempuan,S1,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1279,49,Laki-laki,SLTP,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1280,37,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1281,-,Laki-laki,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1282,21,Perempuan,SLTA,PETANI,4,4,4,4,4,4,4,4,4
+Responden 1283,-,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1284,44,Laki-laki,SLTA,SWASTA,4,4,4,3,4,4,4,4,4
+Responden 1285,33,Perempuan,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1286,49,Laki-laki,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1287,49,Perempuan,SLTA,SWASTA,3,4,4,4,4,4,4,4,4
+Responden 1288,-,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1289,52,Perempuan,SLTP,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1290,40,Perempuan,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,3
+Responden 1291,-,Laki-laki,SLTA,MAHASISWA,4,4,4,4,4,4,4,4,4
+Responden 1292,33,Laki-laki,SLTP,SWASTA,4,4,3,3,4,3,4,3,4
+Responden 1293,51,Laki-laki,D3,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1294,37,Perempuan,SLTA,WIRAUSAHA,4,4,4,3,4,3,4,3,4
+Responden 1295,-,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,3,3
+Responden 1296,50,Laki-laki,TAMAT SD,WIRAUSAHA,3,4,4,4,4,4,4,4,3
+Responden 1297,68,Perempuan,SLTP,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1298,25,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1299,36,Perempuan,SLTA,KARYAWAN HONORER,4,3,4,4,4,4,4,4,4
+Responden 1300,49,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1301,-,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1302,-,Laki-laki,TAMAT SD,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 1303,35,Perempuan,S1,PNS,4,4,4,4,4,4,4,4,4
+Responden 1304,47,Perempuan,D3,PNS,4,4,4,4,4,4,3,4,4
+Responden 1305,-,Laki-laki,TAMAT SD,WIRAUSAHA,3,4,4,4,4,4,4,4,4
+Responden 1306,-,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,3
+Responden 1307,31,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,3
+Responden 1308,25,Perempuan,S1,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 1309,-,Perempuan,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1310,39,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1311,35,Laki-laki,SLTA,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 1312,44,Perempuan,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 1313,66,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1314,-,Laki-laki,TAMAT SD,NELAYAN,4,4,4,4,4,4,4,4,4
+Responden 1315,23,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,3
+Responden 1316,-,Perempuan,S1,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1317,27,Laki-laki,SLTA,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1318,-,Laki-laki,SLTA,SWASTA,4,4,4,3,4,4,4,4,4
+Responden 1319,54,Perempuan,SLTA,PNS,3,3,3,3,3,4,4,4,4
+Responden 1320,-,Perempuan,TAMAT SD,SWASTA,3,3,3,3,3,4,4,4,4
+Responden 1321,32,Laki-laki,SLTP,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1322,-,Laki-laki,SLTA,SWASTA,3,3,3,3,4,4,4,4,4
+Responden 1323,25,Laki-laki,TAMAT SD,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1324,-,Laki-laki,SLTA,MAHASISWA,3,3,3,3,3,4,4,4,4
+Responden 1325,27,Laki-laki,SLTA,KARYAWAN HONORER,4,3,4,4,4,4,4,4,4
+Responden 1326,32,Perempuan,S1,PNS,4,4,4,4,4,4,4,4,4
+Responden 1327,34,Laki-laki,S1,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 1328,32,Perempuan,S1,KARYAWAN HONORER,4,4,4,4,4,4,4,4,4
+Responden 1329,24,Laki-laki,D3,PNS,4,4,4,4,4,4,4,4,4
+Responden 1330,25,Perempuan,S1,PNS,4,4,4,4,4,4,4,4,4
+Responden 1331,45,Laki-laki,D3,SWASTA,3,4,4,4,4,4,4,4,4
+Responden 1332,27,Perempuan,D3,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1333,25,Perempuan,S1,PERAWAT,4,4,4,4,4,4,4,4,4
+Responden 1334,25,Perempuan,D3,PERAWAT,4,4,4,4,4,4,4,4,4
+Responden 1335,42,Perempuan,SLTA,PETANI,4,4,4,4,4,4,4,4,4
+Responden 1336,40,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1337,42,Laki-laki,SLTP,PETANI,4,4,4,4,4,4,4,4,4
+Responden 1338,41,Perempuan,TAMAT SD,SWASTA,4,4,4,4,4,4,4,4,4
+Responden 1339,22,Laki-laki,SLTP,SWASTA,4,4,4,4,4,4,4,4,3
+Responden 1340,-,Perempuan,SLTA,WIRAUSAHA,4,4,4,4,4,4,4,4,4
+Responden 1341,60,Laki-laki,TAMAT SD,WIRAUSAHA,4,4,4,3,4,3,4,3,4
+Responden 1342,26,Perempuan,TAMAT SD,PETANI,4,4,4,4,4,4,4,4,4
+Responden 1343,44,Perempuan,TAMAT SD,WIRAUSAHA,4,4,4,4,4,3,4,3,4
+Responden 1344,-,Laki-laki,SLTA,SWASTA,4,4,4,3,4,4,4,3,3
